@@ -32,14 +32,6 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideALargeSmall, options);
     }
 
-    public static Icon lucideAccessibility() {
-        return lucideAccessibility(IconOptions.DEFAULT);
-    }
-
-    public static Icon lucideAccessibility(IconOptions options) {
-        return new Icon(INSTANCE::lucideAccessibility, options);
-    }
-
     public static Icon lucideActivity() {
         return lucideActivity(IconOptions.DEFAULT);
     }
@@ -382,6 +374,54 @@ public final class LucideIcons {
 
     public static Icon lucideAppWindowMac(IconOptions options) {
         return new Icon(INSTANCE::lucideAppWindowMac, options);
+    }
+
+    public static Icon lucideAppWindowMacMinus() {
+        return lucideAppWindowMacMinus(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideAppWindowMacMinus(IconOptions options) {
+        return new Icon(INSTANCE::lucideAppWindowMacMinus, options);
+    }
+
+    public static Icon lucideAppWindowMacPlus() {
+        return lucideAppWindowMacPlus(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideAppWindowMacPlus(IconOptions options) {
+        return new Icon(INSTANCE::lucideAppWindowMacPlus, options);
+    }
+
+    public static Icon lucideAppWindowMacX() {
+        return lucideAppWindowMacX(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideAppWindowMacX(IconOptions options) {
+        return new Icon(INSTANCE::lucideAppWindowMacX, options);
+    }
+
+    public static Icon lucideAppWindowMinus() {
+        return lucideAppWindowMinus(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideAppWindowMinus(IconOptions options) {
+        return new Icon(INSTANCE::lucideAppWindowMinus, options);
+    }
+
+    public static Icon lucideAppWindowPlus() {
+        return lucideAppWindowPlus(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideAppWindowPlus(IconOptions options) {
+        return new Icon(INSTANCE::lucideAppWindowPlus, options);
+    }
+
+    public static Icon lucideAppWindowX() {
+        return lucideAppWindowX(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideAppWindowX(IconOptions options) {
+        return new Icon(INSTANCE::lucideAppWindowX, options);
     }
 
     public static Icon lucideApple() {
@@ -1136,6 +1176,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideBaggageClaim, options);
     }
 
+    public static Icon lucideBalcony() {
+        return lucideBalcony(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideBalcony(IconOptions options) {
+        return new Icon(INSTANCE::lucideBalcony, options);
+    }
+
     public static Icon lucideBallWave() {
         return lucideBallWave(IconOptions.DEFAULT);
     }
@@ -1240,12 +1288,28 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideBarrel, options);
     }
 
+    public static Icon lucideBaseball() {
+        return lucideBaseball(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideBaseball(IconOptions options) {
+        return new Icon(INSTANCE::lucideBaseball, options);
+    }
+
     public static Icon lucideBaseline() {
         return lucideBaseline(IconOptions.DEFAULT);
     }
 
     public static Icon lucideBaseline(IconOptions options) {
         return new Icon(INSTANCE::lucideBaseline, options);
+    }
+
+    public static Icon lucideBasketball() {
+        return lucideBasketball(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideBasketball(IconOptions options) {
+        return new Icon(INSTANCE::lucideBasketball, options);
     }
 
     public static Icon lucideBath() {
@@ -1310,6 +1374,14 @@ public final class LucideIcons {
 
     public static Icon lucideBatteryPlus(IconOptions options) {
         return new Icon(INSTANCE::lucideBatteryPlus, options);
+    }
+
+    public static Icon lucideBeachBall() {
+        return lucideBeachBall(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideBeachBall(IconOptions options) {
+        return new Icon(INSTANCE::lucideBeachBall, options);
     }
 
     public static Icon lucideBeaker() {
@@ -1502,14 +1574,6 @@ public final class LucideIcons {
 
     public static Icon lucideBicepsFlexed(IconOptions options) {
         return new Icon(INSTANCE::lucideBicepsFlexed, options);
-    }
-
-    public static Icon lucideBike() {
-        return lucideBike(IconOptions.DEFAULT);
-    }
-
-    public static Icon lucideBike(IconOptions options) {
-        return new Icon(INSTANCE::lucideBike, options);
     }
 
     public static Icon lucideBinary() {
@@ -1992,6 +2056,22 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideBowArrow, options);
     }
 
+    public static Icon lucideBowlChopsticks() {
+        return lucideBowlChopsticks(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideBowlChopsticks(IconOptions options) {
+        return new Icon(INSTANCE::lucideBowlChopsticks, options);
+    }
+
+    public static Icon lucideBowling() {
+        return lucideBowling(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideBowling(IconOptions options) {
+        return new Icon(INSTANCE::lucideBowling, options);
+    }
+
     public static Icon lucideBox() {
         return lucideBox(IconOptions.DEFAULT);
     }
@@ -2024,12 +2104,28 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideBoxesLinked, options);
     }
 
+    public static Icon lucideBoxingGlove() {
+        return lucideBoxingGlove(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideBoxingGlove(IconOptions options) {
+        return new Icon(INSTANCE::lucideBoxingGlove, options);
+    }
+
     public static Icon lucideBraces() {
         return lucideBraces(IconOptions.DEFAULT);
     }
 
     public static Icon lucideBraces(IconOptions options) {
         return new Icon(INSTANCE::lucideBraces, options);
+    }
+
+    public static Icon lucideBracesSigma() {
+        return lucideBracesSigma(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideBracesSigma(IconOptions options) {
+        return new Icon(INSTANCE::lucideBracesSigma, options);
     }
 
     public static Icon lucideBrackets() {
@@ -2222,6 +2318,22 @@ public final class LucideIcons {
 
     public static Icon lucideBugPlay(IconOptions options) {
         return new Icon(INSTANCE::lucideBugPlay, options);
+    }
+
+    public static Icon lucideBugStop() {
+        return lucideBugStop(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideBugStop(IconOptions options) {
+        return new Icon(INSTANCE::lucideBugStop, options);
+    }
+
+    public static Icon lucideBugX() {
+        return lucideBugX(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideBugX(IconOptions options) {
+        return new Icon(INSTANCE::lucideBugX, options);
     }
 
     public static Icon lucideBuilding() {
@@ -2472,6 +2584,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideCalendarRange, options);
     }
 
+    public static Icon lucideCalendarRss() {
+        return lucideCalendarRss(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideCalendarRss(IconOptions options) {
+        return new Icon(INSTANCE::lucideCalendarRss, options);
+    }
+
     public static Icon lucideCalendarSearch() {
         return lucideCalendarSearch(IconOptions.DEFAULT);
     }
@@ -2510,6 +2630,22 @@ public final class LucideIcons {
 
     public static Icon lucideCalendars(IconOptions options) {
         return new Icon(INSTANCE::lucideCalendars, options);
+    }
+
+    public static Icon lucideCamcorder() {
+        return lucideCamcorder(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideCamcorder(IconOptions options) {
+        return new Icon(INSTANCE::lucideCamcorder, options);
+    }
+
+    public static Icon lucideCamcorderOff() {
+        return lucideCamcorderOff(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideCamcorderOff(IconOptions options) {
+        return new Icon(INSTANCE::lucideCamcorderOff, options);
     }
 
     public static Icon lucideCamera() {
@@ -3192,6 +3328,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideChevronsDownUp, options);
     }
 
+    public static Icon lucideChevronsDownUpOffset() {
+        return lucideChevronsDownUpOffset(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideChevronsDownUpOffset(IconOptions options) {
+        return new Icon(INSTANCE::lucideChevronsDownUpOffset, options);
+    }
+
     public static Icon lucideChevronsFromAxisDashedHorizontal() {
         return lucideChevronsFromAxisDashedHorizontal(IconOptions.DEFAULT);
     }
@@ -3262,6 +3406,14 @@ public final class LucideIcons {
 
     public static Icon lucideChevronsRightLeft(IconOptions options) {
         return new Icon(INSTANCE::lucideChevronsRightLeft, options);
+    }
+
+    public static Icon lucideChevronsRightLeftOffset() {
+        return lucideChevronsRightLeftOffset(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideChevronsRightLeftOffset(IconOptions options) {
+        return new Icon(INSTANCE::lucideChevronsRightLeftOffset, options);
     }
 
     public static Icon lucideChevronsToAxisDashedHorizontal() {
@@ -3848,6 +4000,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideCircleLetterZ, options);
     }
 
+    public static Icon lucideCircleList() {
+        return lucideCircleList(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideCircleList(IconOptions options) {
+        return new Icon(INSTANCE::lucideCircleList, options);
+    }
+
     public static Icon lucideCircleMinus() {
         return lucideCircleMinus(IconOptions.DEFAULT);
     }
@@ -3958,6 +4118,14 @@ public final class LucideIcons {
 
     public static Icon lucideCircleSmall(IconOptions options) {
         return new Icon(INSTANCE::lucideCircleSmall, options);
+    }
+
+    public static Icon lucideCircleSpeedLines() {
+        return lucideCircleSpeedLines(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideCircleSpeedLines(IconOptions options) {
+        return new Icon(INSTANCE::lucideCircleSpeedLines, options);
     }
 
     public static Icon lucideCircleStar() {
@@ -4550,6 +4718,22 @@ public final class LucideIcons {
 
     public static Icon lucideColumns2(IconOptions options) {
         return new Icon(INSTANCE::lucideColumns2, options);
+    }
+
+    public static Icon lucideColumns2PlusLeft() {
+        return lucideColumns2PlusLeft(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideColumns2PlusLeft(IconOptions options) {
+        return new Icon(INSTANCE::lucideColumns2PlusLeft, options);
+    }
+
+    public static Icon lucideColumns2PlusRight() {
+        return lucideColumns2PlusRight(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideColumns2PlusRight(IconOptions options) {
+        return new Icon(INSTANCE::lucideColumns2PlusRight, options);
     }
 
     public static Icon lucideColumns3() {
@@ -5248,6 +5432,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideDiscAlbum, options);
     }
 
+    public static Icon lucideDisplayPort() {
+        return lucideDisplayPort(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideDisplayPort(IconOptions options) {
+        return new Icon(INSTANCE::lucideDisplayPort, options);
+    }
+
     public static Icon lucideDivide() {
         return lucideDivide(IconOptions.DEFAULT);
     }
@@ -5566,6 +5758,14 @@ public final class LucideIcons {
 
     public static Icon lucideEject(IconOptions options) {
         return new Icon(INSTANCE::lucideEject, options);
+    }
+
+    public static Icon lucideElevator() {
+        return lucideElevator(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideElevator(IconOptions options) {
+        return new Icon(INSTANCE::lucideElevator, options);
     }
 
     public static Icon lucideEllipse() {
@@ -6224,6 +6424,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideFileText, options);
     }
 
+    public static Icon lucideFileTextSparkles() {
+        return lucideFileTextSparkles(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideFileTextSparkles(IconOptions options) {
+        return new Icon(INSTANCE::lucideFileTextSparkles, options);
+    }
+
     public static Icon lucideFileType() {
         return lucideFileType(IconOptions.DEFAULT);
     }
@@ -6760,6 +6968,22 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideFolders, options);
     }
 
+    public static Icon lucideFootball() {
+        return lucideFootball(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideFootball(IconOptions options) {
+        return new Icon(INSTANCE::lucideFootball, options);
+    }
+
+    public static Icon lucideFootballHelmet() {
+        return lucideFootballHelmet(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideFootballHelmet(IconOptions options) {
+        return new Icon(INSTANCE::lucideFootballHelmet, options);
+    }
+
     public static Icon lucideFootprints() {
         return lucideFootprints(IconOptions.DEFAULT);
     }
@@ -7168,6 +7392,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideGlobeCheck, options);
     }
 
+    public static Icon lucideGlobeClock() {
+        return lucideGlobeClock(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideGlobeClock(IconOptions options) {
+        return new Icon(INSTANCE::lucideGlobeClock, options);
+    }
+
     public static Icon lucideGlobeCode() {
         return lucideGlobeCode(IconOptions.DEFAULT);
     }
@@ -7216,6 +7448,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideGoal, options);
     }
 
+    public static Icon lucideGolfBall() {
+        return lucideGolfBall(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideGolfBall(IconOptions options) {
+        return new Icon(INSTANCE::lucideGolfBall, options);
+    }
+
     public static Icon lucideGpu() {
         return lucideGpu(IconOptions.DEFAULT);
     }
@@ -7246,6 +7486,14 @@ public final class LucideIcons {
 
     public static Icon lucideGraphHub(IconOptions options) {
         return new Icon(INSTANCE::lucideGraphHub, options);
+    }
+
+    public static Icon lucideGraphPath() {
+        return lucideGraphPath(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideGraphPath(IconOptions options) {
+        return new Icon(INSTANCE::lucideGraphPath, options);
     }
 
     public static Icon lucideGraphRing() {
@@ -7318,6 +7566,30 @@ public final class LucideIcons {
 
     public static Icon lucideGrid3x3Off(IconOptions options) {
         return new Icon(INSTANCE::lucideGrid3x3Off, options);
+    }
+
+    public static Icon lucideGridLines() {
+        return lucideGridLines(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideGridLines(IconOptions options) {
+        return new Icon(INSTANCE::lucideGridLines, options);
+    }
+
+    public static Icon lucideGridLinesHorizontal() {
+        return lucideGridLinesHorizontal(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideGridLinesHorizontal(IconOptions options) {
+        return new Icon(INSTANCE::lucideGridLinesHorizontal, options);
+    }
+
+    public static Icon lucideGridLinesVertical() {
+        return lucideGridLinesVertical(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideGridLinesVertical(IconOptions options) {
+        return new Icon(INSTANCE::lucideGridLinesVertical, options);
     }
 
     public static Icon lucideGrip() {
@@ -7494,6 +7766,14 @@ public final class LucideIcons {
 
     public static Icon lucideHandleBottomRight(IconOptions options) {
         return new Icon(INSTANCE::lucideHandleBottomRight, options);
+    }
+
+    public static Icon lucideHandsFolded() {
+        return lucideHandsFolded(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideHandsFolded(IconOptions options) {
+        return new Icon(INSTANCE::lucideHandsFolded, options);
     }
 
     public static Icon lucideHandshake() {
@@ -7760,6 +8040,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideHockeyStick, options);
     }
 
+    public static Icon lucideHole() {
+        return lucideHole(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideHole(IconOptions options) {
+        return new Icon(INSTANCE::lucideHole, options);
+    }
+
     public static Icon lucideHop() {
         return lucideHop(IconOptions.DEFAULT);
     }
@@ -7872,6 +8160,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideHousePlus, options);
     }
 
+    public static Icon lucideHousePlusCenter() {
+        return lucideHousePlusCenter(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideHousePlusCenter(IconOptions options) {
+        return new Icon(INSTANCE::lucideHousePlusCenter, options);
+    }
+
     public static Icon lucideHouseWifi() {
         return lucideHouseWifi(IconOptions.DEFAULT);
     }
@@ -7902,6 +8198,14 @@ public final class LucideIcons {
 
     public static Icon lucideIceCreamCone(IconOptions options) {
         return new Icon(INSTANCE::lucideIceCreamCone, options);
+    }
+
+    public static Icon lucideIceSkate() {
+        return lucideIceSkate(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideIceSkate(IconOptions options) {
+        return new Icon(INSTANCE::lucideIceSkate, options);
     }
 
     public static Icon lucideIdCard() {
@@ -7936,6 +8240,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideImageDown, options);
     }
 
+    public static Icon lucideImageExclamationPoint() {
+        return lucideImageExclamationPoint(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideImageExclamationPoint(IconOptions options) {
+        return new Icon(INSTANCE::lucideImageExclamationPoint, options);
+    }
+
     public static Icon lucideImageMinus() {
         return lucideImageMinus(IconOptions.DEFAULT);
     }
@@ -7966,6 +8278,14 @@ public final class LucideIcons {
 
     public static Icon lucideImagePlus(IconOptions options) {
         return new Icon(INSTANCE::lucideImagePlus, options);
+    }
+
+    public static Icon lucideImageSparkles() {
+        return lucideImageSparkles(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideImageSparkles(IconOptions options) {
+        return new Icon(INSTANCE::lucideImageSparkles, options);
     }
 
     public static Icon lucideImageUp() {
@@ -8840,20 +9160,52 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideLink, options);
     }
 
-    public static Icon lucideLink2() {
-        return lucideLink2(IconOptions.DEFAULT);
+    public static Icon lucideLinkBroken() {
+        return lucideLinkBroken(IconOptions.DEFAULT);
     }
 
-    public static Icon lucideLink2(IconOptions options) {
-        return new Icon(INSTANCE::lucideLink2, options);
+    public static Icon lucideLinkBroken(IconOptions options) {
+        return new Icon(INSTANCE::lucideLinkBroken, options);
     }
 
-    public static Icon lucideLink2Off() {
-        return lucideLink2Off(IconOptions.DEFAULT);
+    public static Icon lucideLinkHorizontal() {
+        return lucideLinkHorizontal(IconOptions.DEFAULT);
     }
 
-    public static Icon lucideLink2Off(IconOptions options) {
-        return new Icon(INSTANCE::lucideLink2Off, options);
+    public static Icon lucideLinkHorizontal(IconOptions options) {
+        return new Icon(INSTANCE::lucideLinkHorizontal, options);
+    }
+
+    public static Icon lucideLinkHorizontalBroken() {
+        return lucideLinkHorizontalBroken(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideLinkHorizontalBroken(IconOptions options) {
+        return new Icon(INSTANCE::lucideLinkHorizontalBroken, options);
+    }
+
+    public static Icon lucideLinkHorizontalOff() {
+        return lucideLinkHorizontalOff(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideLinkHorizontalOff(IconOptions options) {
+        return new Icon(INSTANCE::lucideLinkHorizontalOff, options);
+    }
+
+    public static Icon lucideLinkInterlocked() {
+        return lucideLinkInterlocked(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideLinkInterlocked(IconOptions options) {
+        return new Icon(INSTANCE::lucideLinkInterlocked, options);
+    }
+
+    public static Icon lucideLinkOff() {
+        return lucideLinkOff(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideLinkOff(IconOptions options) {
+        return new Icon(INSTANCE::lucideLinkOff, options);
     }
 
     public static Icon lucideList() {
@@ -9046,6 +9398,14 @@ public final class LucideIcons {
 
     public static Icon lucideListX(IconOptions options) {
         return new Icon(INSTANCE::lucideListX, options);
+    }
+
+    public static Icon lucideListXCorner() {
+        return lucideListXCorner(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideListXCorner(IconOptions options) {
+        return new Icon(INSTANCE::lucideListXCorner, options);
     }
 
     public static Icon lucideLoader() {
@@ -9270,6 +9630,14 @@ public final class LucideIcons {
 
     public static Icon lucideMailSearch(IconOptions options) {
         return new Icon(INSTANCE::lucideMailSearch, options);
+    }
+
+    public static Icon lucideMailSend() {
+        return lucideMailSend(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideMailSend(IconOptions options) {
+        return new Icon(INSTANCE::lucideMailSend, options);
     }
 
     public static Icon lucideMailX() {
@@ -10408,28 +10776,28 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideNavigation, options);
     }
 
-    public static Icon lucideNavigation2() {
-        return lucideNavigation2(IconOptions.DEFAULT);
-    }
-
-    public static Icon lucideNavigation2(IconOptions options) {
-        return new Icon(INSTANCE::lucideNavigation2, options);
-    }
-
-    public static Icon lucideNavigation2Off() {
-        return lucideNavigation2Off(IconOptions.DEFAULT);
-    }
-
-    public static Icon lucideNavigation2Off(IconOptions options) {
-        return new Icon(INSTANCE::lucideNavigation2Off, options);
-    }
-
     public static Icon lucideNavigationOff() {
         return lucideNavigationOff(IconOptions.DEFAULT);
     }
 
     public static Icon lucideNavigationOff(IconOptions options) {
         return new Icon(INSTANCE::lucideNavigationOff, options);
+    }
+
+    public static Icon lucideNavigationVertical() {
+        return lucideNavigationVertical(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideNavigationVertical(IconOptions options) {
+        return new Icon(INSTANCE::lucideNavigationVertical, options);
+    }
+
+    public static Icon lucideNavigationVerticalOff() {
+        return lucideNavigationVerticalOff(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideNavigationVerticalOff(IconOptions options) {
+        return new Icon(INSTANCE::lucideNavigationVerticalOff, options);
     }
 
     public static Icon lucideNepaliRupee() {
@@ -10654,6 +11022,14 @@ public final class LucideIcons {
 
     public static Icon lucidePackage2(IconOptions options) {
         return new Icon(INSTANCE::lucidePackage2, options);
+    }
+
+    public static Icon lucidePackageArrowBendUpLeft() {
+        return lucidePackageArrowBendUpLeft(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucidePackageArrowBendUpLeft(IconOptions options) {
+        return new Icon(INSTANCE::lucidePackageArrowBendUpLeft, options);
     }
 
     public static Icon lucidePackageCheck() {
@@ -11120,12 +11496,116 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucidePerfumeBottle, options);
     }
 
-    public static Icon lucidePersonStanding() {
-        return lucidePersonStanding(IconOptions.DEFAULT);
+    public static Icon lucidePerson() {
+        return lucidePerson(IconOptions.DEFAULT);
     }
 
-    public static Icon lucidePersonStanding(IconOptions options) {
-        return new Icon(INSTANCE::lucidePersonStanding, options);
+    public static Icon lucidePerson(IconOptions options) {
+        return new Icon(INSTANCE::lucidePerson, options);
+    }
+
+    public static Icon lucidePersonArmsSpread() {
+        return lucidePersonArmsSpread(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucidePersonArmsSpread(IconOptions options) {
+        return new Icon(INSTANCE::lucidePersonArmsSpread, options);
+    }
+
+    public static Icon lucidePersonCycling() {
+        return lucidePersonCycling(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucidePersonCycling(IconOptions options) {
+        return new Icon(INSTANCE::lucidePersonCycling, options);
+    }
+
+    public static Icon lucidePersonEllipse() {
+        return lucidePersonEllipse(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucidePersonEllipse(IconOptions options) {
+        return new Icon(INSTANCE::lucidePersonEllipse, options);
+    }
+
+    public static Icon lucidePersonHeight() {
+        return lucidePersonHeight(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucidePersonHeight(IconOptions options) {
+        return new Icon(INSTANCE::lucidePersonHeight, options);
+    }
+
+    public static Icon lucidePersonRunning() {
+        return lucidePersonRunning(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucidePersonRunning(IconOptions options) {
+        return new Icon(INSTANCE::lucidePersonRunning, options);
+    }
+
+    public static Icon lucidePersonSitting() {
+        return lucidePersonSitting(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucidePersonSitting(IconOptions options) {
+        return new Icon(INSTANCE::lucidePersonSitting, options);
+    }
+
+    public static Icon lucidePersonSwimming() {
+        return lucidePersonSwimming(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucidePersonSwimming(IconOptions options) {
+        return new Icon(INSTANCE::lucidePersonSwimming, options);
+    }
+
+    public static Icon lucidePersonWalking() {
+        return lucidePersonWalking(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucidePersonWalking(IconOptions options) {
+        return new Icon(INSTANCE::lucidePersonWalking, options);
+    }
+
+    public static Icon lucidePersonWalkingCane() {
+        return lucidePersonWalkingCane(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucidePersonWalkingCane(IconOptions options) {
+        return new Icon(INSTANCE::lucidePersonWalkingCane, options);
+    }
+
+    public static Icon lucidePersonWalkingStick() {
+        return lucidePersonWalkingStick(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucidePersonWalkingStick(IconOptions options) {
+        return new Icon(INSTANCE::lucidePersonWalkingStick, options);
+    }
+
+    public static Icon lucidePersonWheelchair() {
+        return lucidePersonWheelchair(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucidePersonWheelchair(IconOptions options) {
+        return new Icon(INSTANCE::lucidePersonWheelchair, options);
+    }
+
+    public static Icon lucidePersonWheelchairMobility() {
+        return lucidePersonWheelchairMobility(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucidePersonWheelchairMobility(IconOptions options) {
+        return new Icon(INSTANCE::lucidePersonWheelchairMobility, options);
+    }
+
+    public static Icon lucidePersonsHoldingHands() {
+        return lucidePersonsHoldingHands(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucidePersonsHoldingHands(IconOptions options) {
+        return new Icon(INSTANCE::lucidePersonsHoldingHands, options);
     }
 
     public static Icon lucidePhi() {
@@ -11342,6 +11822,14 @@ public final class LucideIcons {
 
     public static Icon lucidePlaneLanding(IconOptions options) {
         return new Icon(INSTANCE::lucidePlaneLanding, options);
+    }
+
+    public static Icon lucidePlaneOff() {
+        return lucidePlaneOff(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucidePlaneOff(IconOptions options) {
+        return new Icon(INSTANCE::lucidePlaneOff, options);
     }
 
     public static Icon lucidePlaneTakeoff() {
@@ -11808,12 +12296,20 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideRectangleHorizontal, options);
     }
 
-    public static Icon lucideRectangleLandscapePlay() {
-        return lucideRectangleLandscapePlay(IconOptions.DEFAULT);
+    public static Icon lucideRectangleHorizontalPlay() {
+        return lucideRectangleHorizontalPlay(IconOptions.DEFAULT);
     }
 
-    public static Icon lucideRectangleLandscapePlay(IconOptions options) {
-        return new Icon(INSTANCE::lucideRectangleLandscapePlay, options);
+    public static Icon lucideRectangleHorizontalPlay(IconOptions options) {
+        return new Icon(INSTANCE::lucideRectangleHorizontalPlay, options);
+    }
+
+    public static Icon lucideRectangleHorizontalPlus() {
+        return lucideRectangleHorizontalPlus(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideRectangleHorizontalPlus(IconOptions options) {
+        return new Icon(INSTANCE::lucideRectangleHorizontalPlus, options);
     }
 
     public static Icon lucideRectangleVertical() {
@@ -11822,6 +12318,14 @@ public final class LucideIcons {
 
     public static Icon lucideRectangleVertical(IconOptions options) {
         return new Icon(INSTANCE::lucideRectangleVertical, options);
+    }
+
+    public static Icon lucideRectangleVerticalArrowDown() {
+        return lucideRectangleVerticalArrowDown(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideRectangleVerticalArrowDown(IconOptions options) {
+        return new Icon(INSTANCE::lucideRectangleVerticalArrowDown, options);
     }
 
     public static Icon lucideRecycle() {
@@ -12160,6 +12664,22 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideRows2, options);
     }
 
+    public static Icon lucideRows2PlusBottom() {
+        return lucideRows2PlusBottom(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideRows2PlusBottom(IconOptions options) {
+        return new Icon(INSTANCE::lucideRows2PlusBottom, options);
+    }
+
+    public static Icon lucideRows2PlusTop() {
+        return lucideRows2PlusTop(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideRows2PlusTop(IconOptions options) {
+        return new Icon(INSTANCE::lucideRows2PlusTop, options);
+    }
+
     public static Icon lucideRows3() {
         return lucideRows3(IconOptions.DEFAULT);
     }
@@ -12488,6 +13008,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideScrew, options);
     }
 
+    public static Icon lucideScrewdriver() {
+        return lucideScrewdriver(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideScrewdriver(IconOptions options) {
+        return new Icon(INSTANCE::lucideScrewdriver, options);
+    }
+
     public static Icon lucideScroll() {
         return lucideScroll(IconOptions.DEFAULT);
     }
@@ -12542,6 +13070,14 @@ public final class LucideIcons {
 
     public static Icon lucideSearchSlash(IconOptions options) {
         return new Icon(INSTANCE::lucideSearchSlash, options);
+    }
+
+    public static Icon lucideSearchSparkles() {
+        return lucideSearchSparkles(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideSearchSparkles(IconOptions options) {
+        return new Icon(INSTANCE::lucideSearchSparkles, options);
     }
 
     public static Icon lucideSearchX() {
@@ -12982,6 +13518,14 @@ public final class LucideIcons {
 
     public static Icon lucideShuffle(IconOptions options) {
         return new Icon(INSTANCE::lucideShuffle, options);
+    }
+
+    public static Icon lucideShuttlecock() {
+        return lucideShuttlecock(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideShuttlecock(IconOptions options) {
+        return new Icon(INSTANCE::lucideShuttlecock, options);
     }
 
     public static Icon lucideSigma() {
@@ -14080,6 +14624,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideSquareLibrary, options);
     }
 
+    public static Icon lucideSquareList() {
+        return lucideSquareList(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideSquareList(IconOptions options) {
+        return new Icon(INSTANCE::lucideSquareList, options);
+    }
+
     public static Icon lucideSquareMenu() {
         return lucideSquareMenu(IconOptions.DEFAULT);
     }
@@ -14224,6 +14776,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideSquarePlus, options);
     }
 
+    public static Icon lucideSquarePlusCorner() {
+        return lucideSquarePlusCorner(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideSquarePlusCorner(IconOptions options) {
+        return new Icon(INSTANCE::lucideSquarePlusCorner, options);
+    }
+
     public static Icon lucideSquarePower() {
         return lucideSquarePower(IconOptions.DEFAULT);
     }
@@ -14280,22 +14840,6 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideSquareSparkles, options);
     }
 
-    public static Icon lucideSquareSplitHorizontal() {
-        return lucideSquareSplitHorizontal(IconOptions.DEFAULT);
-    }
-
-    public static Icon lucideSquareSplitHorizontal(IconOptions options) {
-        return new Icon(INSTANCE::lucideSquareSplitHorizontal, options);
-    }
-
-    public static Icon lucideSquareSplitVertical() {
-        return lucideSquareSplitVertical(IconOptions.DEFAULT);
-    }
-
-    public static Icon lucideSquareSplitVertical(IconOptions options) {
-        return new Icon(INSTANCE::lucideSquareSplitVertical, options);
-    }
-
     public static Icon lucideSquareSquare() {
         return lucideSquareSquare(IconOptions.DEFAULT);
     }
@@ -14342,6 +14886,78 @@ public final class LucideIcons {
 
     public static Icon lucideSquareText(IconOptions options) {
         return new Icon(INSTANCE::lucideSquareText, options);
+    }
+
+    public static Icon lucideSquareTextAlignBottomCenter() {
+        return lucideSquareTextAlignBottomCenter(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideSquareTextAlignBottomCenter(IconOptions options) {
+        return new Icon(INSTANCE::lucideSquareTextAlignBottomCenter, options);
+    }
+
+    public static Icon lucideSquareTextAlignBottomLeft() {
+        return lucideSquareTextAlignBottomLeft(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideSquareTextAlignBottomLeft(IconOptions options) {
+        return new Icon(INSTANCE::lucideSquareTextAlignBottomLeft, options);
+    }
+
+    public static Icon lucideSquareTextAlignBottomRight() {
+        return lucideSquareTextAlignBottomRight(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideSquareTextAlignBottomRight(IconOptions options) {
+        return new Icon(INSTANCE::lucideSquareTextAlignBottomRight, options);
+    }
+
+    public static Icon lucideSquareTextAlignMiddleCenter() {
+        return lucideSquareTextAlignMiddleCenter(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideSquareTextAlignMiddleCenter(IconOptions options) {
+        return new Icon(INSTANCE::lucideSquareTextAlignMiddleCenter, options);
+    }
+
+    public static Icon lucideSquareTextAlignMiddleLeft() {
+        return lucideSquareTextAlignMiddleLeft(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideSquareTextAlignMiddleLeft(IconOptions options) {
+        return new Icon(INSTANCE::lucideSquareTextAlignMiddleLeft, options);
+    }
+
+    public static Icon lucideSquareTextAlignMiddleRight() {
+        return lucideSquareTextAlignMiddleRight(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideSquareTextAlignMiddleRight(IconOptions options) {
+        return new Icon(INSTANCE::lucideSquareTextAlignMiddleRight, options);
+    }
+
+    public static Icon lucideSquareTextAlignTopCenter() {
+        return lucideSquareTextAlignTopCenter(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideSquareTextAlignTopCenter(IconOptions options) {
+        return new Icon(INSTANCE::lucideSquareTextAlignTopCenter, options);
+    }
+
+    public static Icon lucideSquareTextAlignTopLeft() {
+        return lucideSquareTextAlignTopLeft(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideSquareTextAlignTopLeft(IconOptions options) {
+        return new Icon(INSTANCE::lucideSquareTextAlignTopLeft, options);
+    }
+
+    public static Icon lucideSquareTextAlignTopRight() {
+        return lucideSquareTextAlignTopRight(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideSquareTextAlignTopRight(IconOptions options) {
+        return new Icon(INSTANCE::lucideSquareTextAlignTopRight, options);
     }
 
     public static Icon lucideSquareUser() {
@@ -14424,6 +15040,22 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideSquirrel, options);
     }
 
+    public static Icon lucideStairsArrowDownLeft() {
+        return lucideStairsArrowDownLeft(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideStairsArrowDownLeft(IconOptions options) {
+        return new Icon(INSTANCE::lucideStairsArrowDownLeft, options);
+    }
+
+    public static Icon lucideStairsArrowUpRight() {
+        return lucideStairsArrowUpRight(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideStairsArrowUpRight(IconOptions options) {
+        return new Icon(INSTANCE::lucideStairsArrowUpRight, options);
+    }
+
     public static Icon lucideStamp() {
         return lucideStamp(IconOptions.DEFAULT);
     }
@@ -14486,6 +15118,14 @@ public final class LucideIcons {
 
     public static Icon lucideStarX(IconOptions options) {
         return new Icon(INSTANCE::lucideStarX, options);
+    }
+
+    public static Icon lucideSteeringWheel() {
+        return lucideSteeringWheel(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideSteeringWheel(IconOptions options) {
+        return new Icon(INSTANCE::lucideSteeringWheel, options);
     }
 
     public static Icon lucideStepBack() {
@@ -14864,6 +15504,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideTableRowsSplit, options);
     }
 
+    public static Icon lucideTableTennis() {
+        return lucideTableTennis(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideTableTennis(IconOptions options) {
+        return new Icon(INSTANCE::lucideTableTennis, options);
+    }
+
     public static Icon lucideTablet() {
         return lucideTablet(IconOptions.DEFAULT);
     }
@@ -14982,6 +15630,14 @@ public final class LucideIcons {
 
     public static Icon lucideTelescope(IconOptions options) {
         return new Icon(INSTANCE::lucideTelescope, options);
+    }
+
+    public static Icon lucideTennisBall() {
+        return lucideTennisBall(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideTennisBall(IconOptions options) {
+        return new Icon(INSTANCE::lucideTennisBall, options);
     }
 
     public static Icon lucideTent() {
@@ -15464,6 +16120,14 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideTrainFrontTunnel, options);
     }
 
+    public static Icon lucideTrainHighSpeed() {
+        return lucideTrainHighSpeed(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideTrainHighSpeed(IconOptions options) {
+        return new Icon(INSTANCE::lucideTrainHighSpeed, options);
+    }
+
     public static Icon lucideTrainTrack() {
         return lucideTrainTrack(IconOptions.DEFAULT);
     }
@@ -15494,6 +16158,14 @@ public final class LucideIcons {
 
     public static Icon lucideTrash(IconOptions options) {
         return new Icon(INSTANCE::lucideTrash, options);
+    }
+
+    public static Icon lucideTrashLeaf() {
+        return lucideTrashLeaf(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideTrashLeaf(IconOptions options) {
+        return new Icon(INSTANCE::lucideTrashLeaf, options);
     }
 
     public static Icon lucideTrashOff() {
@@ -15752,22 +16424,6 @@ public final class LucideIcons {
         return new Icon(INSTANCE::lucideUniversity, options);
     }
 
-    public static Icon lucideUnlink() {
-        return lucideUnlink(IconOptions.DEFAULT);
-    }
-
-    public static Icon lucideUnlink(IconOptions options) {
-        return new Icon(INSTANCE::lucideUnlink, options);
-    }
-
-    public static Icon lucideUnlink2() {
-        return lucideUnlink2(IconOptions.DEFAULT);
-    }
-
-    public static Icon lucideUnlink2(IconOptions options) {
-        return new Icon(INSTANCE::lucideUnlink2, options);
-    }
-
     public static Icon lucideUnplug() {
         return lucideUnplug(IconOptions.DEFAULT);
     }
@@ -15990,6 +16646,14 @@ public final class LucideIcons {
 
     public static Icon lucideUserRoundStar(IconOptions options) {
         return new Icon(INSTANCE::lucideUserRoundStar, options);
+    }
+
+    public static Icon lucideUserRoundStethoscope() {
+        return lucideUserRoundStethoscope(IconOptions.DEFAULT);
+    }
+
+    public static Icon lucideUserRoundStethoscope(IconOptions options) {
+        return new Icon(INSTANCE::lucideUserRoundStethoscope, options);
     }
 
     public static Icon lucideUserRoundX() {
