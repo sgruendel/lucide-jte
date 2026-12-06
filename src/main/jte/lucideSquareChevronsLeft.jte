@@ -20,7 +20,7 @@
   class="${IconAttributes.classAppend("lucide lucide-square-chevrons-left-icon lucide-square-chevrons-left", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M10 9L7 12L10 15" />
-  <path vector-effect="${vectorEffect}" d="M16 9L13 12L16 15" />
+  <path vector-effect="${vectorEffect}" d="m10 9-3 3 3 3" />
+  <path vector-effect="${vectorEffect}" d="m16 9-3 3 3 3" />
   <rect vector-effect="${vectorEffect}" x="3" y="3" width="18" height="18" rx="2" />
 </svg>

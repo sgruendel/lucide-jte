@@ -20,9 +20,9 @@
   class="${IconAttributes.classAppend("lucide lucide-vibrate-off-icon lucide-vibrate-off", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
+  <path vector-effect="${vectorEffect}" d="M10.657 5H14a2 2 0 0 1 2 2v3.343" />
+  <path vector-effect="${vectorEffect}" d="M16 16v1a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2V8" />
+  <path vector-effect="${vectorEffect}" d="m2 2 20 20" />
   <path vector-effect="${vectorEffect}" d="m2 8 2 2-2 2 2 2-2 2" />
   <path vector-effect="${vectorEffect}" d="m22 8-2 2 2 2-2 2 2 2" />
-  <path vector-effect="${vectorEffect}" d="M8 8v10c0 .55.45 1 1 1h6c.55 0 1-.45 1-1v-2" />
-  <path vector-effect="${vectorEffect}" d="M16 10.34V6c0-.55-.45-1-1-1h-4.34" />
-  <line vector-effect="${vectorEffect}" x1="2" x2="22" y1="2" y2="22" />
 </svg>

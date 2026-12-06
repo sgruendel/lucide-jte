@@ -3,7 +3,7 @@
 Maven Central releases are built, signed, and published locally. Keep the signing
 private key and Central Portal credentials on your machine.
 
-The [GitHub release workflow](.github/workflows/release.yml) runs when a
+The [GitHub release workflow](.github/workflows/release.yaml) runs when a
 `vMAJOR.MINOR.PATCH` tag is pushed. It requires verification on Java 17, 21, and 25
 to pass, including generator tests, version checks, and consumer template tests,
 then creates a GitHub release with generated notes using GitHub's automatic token.

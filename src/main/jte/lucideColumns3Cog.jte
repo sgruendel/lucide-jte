@@ -20,7 +20,7 @@
   class="${IconAttributes.classAppend("lucide lucide-columns-3-cog-icon lucide-columns-3-cog", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M10.6 21H5a2 2 0 01-2-2V5a2 2 0 012-2h14a2 2 0 012 2v5.6" />
+  <path vector-effect="${vectorEffect}" d="M10.6 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5.6" />
   <path vector-effect="${vectorEffect}" d="m14.305 19.53.923-.382" />
   <path vector-effect="${vectorEffect}" d="M15 3v7.6" />
   <path vector-effect="${vectorEffect}" d="m15.229 16.852-.924-.383" />

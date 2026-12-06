@@ -20,6 +20,6 @@
   class="${IconAttributes.classAppend("lucide lucide-move-up-icon lucide-move-up", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M8 6L12 2L16 6" />
-  <path vector-effect="${vectorEffect}" d="M12 2V22" />
+  <path vector-effect="${vectorEffect}" d="m8 6 4-4 4 4" />
+  <path vector-effect="${vectorEffect}" d="M12 2v20" />
 </svg>

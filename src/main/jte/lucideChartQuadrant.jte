@@ -22,9 +22,9 @@
 >
   <path vector-effect="${vectorEffect}" d="M13 3v18" />
   <path vector-effect="${vectorEffect}" d="M3 12h18" />
-  <path vector-effect="${vectorEffect}" d="M3 3v16a2 2 0 002 2h16" />
-  <circle vector-effect="${vectorEffect}" cx="17.5" cy="5.5" r="0.5" fill="currentColor" />
-  <circle vector-effect="${vectorEffect}" cx="19.5" cy="16.5" r="0.5" fill="currentColor" />
-  <circle vector-effect="${vectorEffect}" cx="7.5" cy="16.5" r="0.5" fill="currentColor" />
-  <circle vector-effect="${vectorEffect}" cx="7.5" cy="7.5" r="0.5" fill="currentColor" />
+  <path vector-effect="${vectorEffect}" d="M3 3v16a2 2 0 0 0 2 2h16" />
+  <circle vector-effect="${vectorEffect}" cx="17.5" cy="5.5" r=".5" fill="currentColor" />
+  <circle vector-effect="${vectorEffect}" cx="19.5" cy="16.5" r=".5" fill="currentColor" />
+  <circle vector-effect="${vectorEffect}" cx="7.5" cy="16.5" r=".5" fill="currentColor" />
+  <circle vector-effect="${vectorEffect}" cx="7.5" cy="7.5" r=".5" fill="currentColor" />
 </svg>

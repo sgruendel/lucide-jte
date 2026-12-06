@@ -20,7 +20,7 @@
   class="${IconAttributes.classAppend("lucide lucide-joystick-icon lucide-joystick", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M21 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-2Z" />
+  <path vector-effect="${vectorEffect}" d="M21 17a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v2a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2z" />
   <path vector-effect="${vectorEffect}" d="M6 15v-2" />
   <path vector-effect="${vectorEffect}" d="M12 15V9" />
   <circle vector-effect="${vectorEffect}" cx="12" cy="6" r="3" />

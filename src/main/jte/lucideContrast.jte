@@ -21,5 +21,5 @@
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
   <circle vector-effect="${vectorEffect}" cx="12" cy="12" r="10" />
-  <path vector-effect="${vectorEffect}" d="M12 18a6 6 0 0 0 0-12v12z" />
+  <path vector-effect="${vectorEffect}" d="M12 18a6 6 0 0 0 0-12z" />
 </svg>

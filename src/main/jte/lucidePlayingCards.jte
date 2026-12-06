@@ -22,8 +22,8 @@
 >
   <path
     vector-effect="${vectorEffect}"
-    d="M14.832 8.445a1 1 0 00-1.589-.098l-2.075 3.098a1 1 0 000 1.11l2 3a1 1 0 001.664 0l2-3a1 1 0 000-1.11z"
+    d="M14.832 8.445a1 1 0 0 0-1.589-.098l-2.075 3.098a1 1 0 0 0 0 1.11l2 3a1 1 0 0 0 1.664 0l2-3a1 1 0 0 0 0-1.11z"
   />
-  <path vector-effect="${vectorEffect}" d="m7.18 20.827-5-11a2 2 0 01.993-2.647L7 5.44" />
+  <path vector-effect="${vectorEffect}" d="m7.18 20.827-5-11a2 2 0 0 1 .993-2.647L7 5.44" />
   <rect vector-effect="${vectorEffect}" x="7" y="2" width="14" height="20" rx="2" />
 </svg>

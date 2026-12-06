@@ -22,5 +22,5 @@
 >
   <path vector-effect="${vectorEffect}" d="m2 8 2 2-2 2 2 2-2 2" />
   <path vector-effect="${vectorEffect}" d="m22 8-2 2 2 2-2 2 2 2" />
-  <rect vector-effect="${vectorEffect}" width="8" height="14" x="8" y="5" rx="1" />
+  <rect vector-effect="${vectorEffect}" x="8" y="5" width="8" height="14" rx="2" />
 </svg>

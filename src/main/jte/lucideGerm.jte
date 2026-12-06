@@ -32,7 +32,7 @@
   <path vector-effect="${vectorEffect}" d="M9 20v2" />
   <path
     vector-effect="${vectorEffect}"
-    d="M9.33 7.035c-.51 1.478-1.786 2.93-3.09 3.794A5 5 0 009 20a12.1 12.1 0 0011.902-9.916A6 6 0 009.33 7.035"
+    d="M9.33 7.035c-.51 1.478-1.786 2.93-3.09 3.794A5 5 0 0 0 9 20a12.1 12.1 0 0 0 11.902-9.916A6 6 0 0 0 9.33 7.035"
   />
   <circle vector-effect="${vectorEffect}" cx="15" cy="9" r="2" />
 </svg>

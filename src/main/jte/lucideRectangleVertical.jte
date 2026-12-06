@@ -20,5 +20,5 @@
   class="${IconAttributes.classAppend("lucide lucide-rectangle-vertical-icon lucide-rectangle-vertical", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <rect vector-effect="${vectorEffect}" width="12" height="20" x="6" y="2" rx="2" />
+  <rect vector-effect="${vectorEffect}" width="14" height="20" x="5" y="2" rx="2" />
 </svg>

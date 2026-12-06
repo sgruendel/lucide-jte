@@ -20,6 +20,6 @@
   class="${IconAttributes.classAppend("lucide lucide-battery-icon lucide-battery", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M 22 14 L 22 10" />
+  <path vector-effect="${vectorEffect}" d="M22 14v-4" />
   <rect vector-effect="${vectorEffect}" x="2" y="6" width="16" height="12" rx="2" />
 </svg>

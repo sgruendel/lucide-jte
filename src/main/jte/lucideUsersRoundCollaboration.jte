@@ -20,10 +20,10 @@
   class="${IconAttributes.classAppend("lucide lucide-users-round-collaboration-icon lucide-users-round-collaboration", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M20.453 8.911a9 9 0 00-6.696-5.738" />
-  <path vector-effect="${vectorEffect}" d="M21 22a4 4 0 00-8 0" />
-  <path vector-effect="${vectorEffect}" d="M3 12a4 4 0 017.963-.543" />
-  <path vector-effect="${vectorEffect}" d="M3.889 15.9a9 9 0 005.247 4.632" />
+  <path vector-effect="${vectorEffect}" d="M20.453 8.911a9 9 0 0 0-6.696-5.738" />
+  <path vector-effect="${vectorEffect}" d="M21 22a4 4 0 0 0-8 0" />
+  <path vector-effect="${vectorEffect}" d="M3 12a4 4 0 0 1 7.963-.543" />
+  <path vector-effect="${vectorEffect}" d="M3.889 15.9a9 9 0 0 0 5.247 4.632" />
   <circle vector-effect="${vectorEffect}" cx="17" cy="15" r="3" />
   <circle vector-effect="${vectorEffect}" cx="7" cy="5" r="3" />
 </svg>

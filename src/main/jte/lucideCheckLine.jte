@@ -20,7 +20,7 @@
   class="${IconAttributes.classAppend("lucide lucide-check-line-icon lucide-check-line", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M20 4L9 15" />
-  <path vector-effect="${vectorEffect}" d="M21 19L3 19" />
-  <path vector-effect="${vectorEffect}" d="M9 15L4 10" />
+  <path vector-effect="${vectorEffect}" d="M20 4 9 15" />
+  <path vector-effect="${vectorEffect}" d="M21 19H3" />
+  <path vector-effect="${vectorEffect}" d="m9 15-5-5" />
 </svg>

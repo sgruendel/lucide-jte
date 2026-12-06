@@ -20,9 +20,9 @@
   class="${IconAttributes.classAppend("lucide lucide-hard-drive-download-icon lucide-hard-drive-download", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M12 2v8" />
-  <path vector-effect="${vectorEffect}" d="m16 6-4 4-4-4" />
-  <rect vector-effect="${vectorEffect}" width="20" height="8" x="2" y="14" rx="2" />
-  <path vector-effect="${vectorEffect}" d="M6 18h.01" />
   <path vector-effect="${vectorEffect}" d="M10 18h.01" />
+  <path vector-effect="${vectorEffect}" d="M12 2v8" />
+  <path vector-effect="${vectorEffect}" d="m15 7-3 3-3-3" />
+  <path vector-effect="${vectorEffect}" d="M6 18h.01" />
+  <rect vector-effect="${vectorEffect}" x="2" y="14" width="20" height="8" rx="2" />
 </svg>

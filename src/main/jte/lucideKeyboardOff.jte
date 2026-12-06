@@ -20,10 +20,10 @@
   class="${IconAttributes.classAppend("lucide lucide-keyboard-off-icon lucide-keyboard-off", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M 20 4 A2 2 0 0 1 22 6" />
-  <path vector-effect="${vectorEffect}" d="M 22 6 L 22 16.41" />
-  <path vector-effect="${vectorEffect}" d="M 7 16 L 16 16" />
-  <path vector-effect="${vectorEffect}" d="M 9.69 4 L 20 4" />
+  <path vector-effect="${vectorEffect}" d="M20 4a2 2 0 0 1 2 2" />
+  <path vector-effect="${vectorEffect}" d="M22 6v10.41" />
+  <path vector-effect="${vectorEffect}" d="M7 16h9" />
+  <path vector-effect="${vectorEffect}" d="M9.69 4H20" />
   <path vector-effect="${vectorEffect}" d="M14 8h.01" />
   <path vector-effect="${vectorEffect}" d="M18 8h.01" />
   <path vector-effect="${vectorEffect}" d="m2 2 20 20" />

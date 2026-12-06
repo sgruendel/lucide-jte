@@ -22,6 +22,6 @@
 >
   <path vector-effect="${vectorEffect}" d="M15 10V9" />
   <path vector-effect="${vectorEffect}" d="M9 10V9" />
-  <path vector-effect="${vectorEffect}" d="M9 16a5 5 0 016 0" />
+  <path vector-effect="${vectorEffect}" d="M9 16a5 5 0 0 1 6 0" />
   <circle vector-effect="${vectorEffect}" cx="12" cy="12" r="10" />
 </svg>

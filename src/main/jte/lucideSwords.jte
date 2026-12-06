@@ -21,10 +21,13 @@
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
   <path vector-effect="${vectorEffect}" d="m13 19 6-6" />
-  <path vector-effect="${vectorEffect}" d="M14.5 17.5 3.586 6.586A2 2 0 013 5.172V3h2.172a2 2 0 011.414.586L17.5 14.5" />
   <path
     vector-effect="${vectorEffect}"
-    d="m14.828 6.172 2.586-2.586A2 2 0 0118.828 3H21v2.172a2 2 0 01-.586 1.414l-2.586 2.586"
+    d="M14.5 17.5 3.586 6.586A2 2 0 0 1 3 5.172V3h2.172a2 2 0 0 1 1.414.586L17.5 14.5"
+  />
+  <path
+    vector-effect="${vectorEffect}"
+    d="m14.828 6.172 2.586-2.586A2 2 0 0 1 18.828 3H21v2.172a2 2 0 0 1-.586 1.414l-2.586 2.586"
   />
   <path vector-effect="${vectorEffect}" d="m16 16 4 4" />
   <path vector-effect="${vectorEffect}" d="m19 21 2-2" />

@@ -21,13 +21,13 @@
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
   <path vector-effect="${vectorEffect}" d="M12 22v-9" />
-  <path vector-effect="${vectorEffect}" d="M14 4h1a3 3 0 013 3l-.004.125A4 4 0 0121 11v2" />
+  <path vector-effect="${vectorEffect}" d="M14 4h1a3 3 0 0 1 3 3l-.004.125A4 4 0 0 1 21 11v2" />
   <path vector-effect="${vectorEffect}" d="m15.5 22 1.5-9" />
   <path
     vector-effect="${vectorEffect}"
-    d="M21 13a1 1 0 01.919 1.394l-2.74 6.394A2 2 0 0117.34 22H6.659a2 2 0 01-1.838-1.212l-2.74-6.394A1 1 0 013 13z"
+    d="M21 13a1 1 0 0 1 .919 1.394l-2.74 6.394A2 2 0 0 1 17.34 22H6.659a2 2 0 0 1-1.838-1.212l-2.74-6.394A1 1 0 0 1 3 13z"
   />
-  <path vector-effect="${vectorEffect}" d="M3 13v-2a4 4 0 013.003-3.875L6 7a3 3 0 013-3h1" />
+  <path vector-effect="${vectorEffect}" d="M3 13v-2a4 4 0 0 1 3.003-3.875L6 7a3 3 0 0 1 3-3h1" />
   <path vector-effect="${vectorEffect}" d="M8.5 22 7 13" />
   <circle vector-effect="${vectorEffect}" cx="12" cy="4" r="2" />
 </svg>

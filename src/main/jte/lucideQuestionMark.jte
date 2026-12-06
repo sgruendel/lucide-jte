@@ -20,6 +20,6 @@
   class="${IconAttributes.classAppend("lucide lucide-question-mark-icon lucide-question-mark", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M12 15c0-2.48 5-2.99 5-6.5a5 4.5 0 00-10 0" />
+  <path vector-effect="${vectorEffect}" d="M12 15c0-2.48 5-2.99 5-6.5a5 4.5 0 0 0-10 0" />
   <path vector-effect="${vectorEffect}" d="M12 20h.01" />
 </svg>

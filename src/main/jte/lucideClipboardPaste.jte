@@ -20,9 +20,9 @@
   class="${IconAttributes.classAppend("lucide lucide-clipboard-paste-icon lucide-clipboard-paste", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M11 14h10" />
-  <path vector-effect="${vectorEffect}" d="M16 4h2a2 2 0 0 1 2 2v1.344" />
-  <path vector-effect="${vectorEffect}" d="m17 18 4-4-4-4" />
-  <path vector-effect="${vectorEffect}" d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 1.793-1.113" />
+  <path vector-effect="${vectorEffect}" d="M12 14h8" />
+  <path vector-effect="${vectorEffect}" d="M16 4h2a2 2 0 0 1 2 2v2.37" />
+  <path vector-effect="${vectorEffect}" d="m17 17 3-3-3-3" />
+  <path vector-effect="${vectorEffect}" d="M8 4H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-.37" />
   <rect vector-effect="${vectorEffect}" x="8" y="2" width="8" height="4" rx="1" />
 </svg>

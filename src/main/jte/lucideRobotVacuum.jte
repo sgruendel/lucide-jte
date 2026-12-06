@@ -22,7 +22,7 @@
 >
   <path vector-effect="${vectorEffect}" d="M11 17h2" />
   <path vector-effect="${vectorEffect}" d="M12 12h.01" />
-  <path vector-effect="${vectorEffect}" d="M17 12a5 5 0 00-10 0" />
+  <path vector-effect="${vectorEffect}" d="M17 12a5 5 0 0 0-10 0" />
   <path vector-effect="${vectorEffect}" d="M19 2v2.8" />
   <path vector-effect="${vectorEffect}" d="M2 5h2.8" />
   <path vector-effect="${vectorEffect}" d="M22 5h-2.8" />

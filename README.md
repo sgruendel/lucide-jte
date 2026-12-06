@@ -8,8 +8,8 @@
 
 [maven-badge]: https://img.shields.io/maven-central/v/io.github.sgruendel/lucide-jte.svg
 [maven-central]: https://central.sonatype.com/artifact/io.github.sgruendel/lucide-jte
-[build-badge]: https://github.com/sgruendel/lucide-jte/actions/workflows/verify.yml/badge.svg?branch=main
-[build-status]: https://github.com/sgruendel/lucide-jte/actions/workflows/verify.yml
+[build-badge]: https://github.com/sgruendel/lucide-jte/actions/workflows/verify.yaml/badge.svg?branch=main
+[build-status]: https://github.com/sgruendel/lucide-jte/actions/workflows/verify.yaml
 [java-badge]: https://img.shields.io/badge/Java-17%2B-blue.svg
 [lucide-badge]: https://img.shields.io/badge/Lucide-1.77.0-f56565.svg
 [license-badge]: https://img.shields.io/badge/License-MIT-green.svg

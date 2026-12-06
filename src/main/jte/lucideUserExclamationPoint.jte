@@ -20,7 +20,7 @@
   class="${IconAttributes.classAppend("lucide lucide-user-exclamation-point-icon lucide-user-exclamation-point", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M15 15H9a4 4 0 00-4 4v2" />
+  <path vector-effect="${vectorEffect}" d="M15 15H9a4 4 0 0 0-4 4v2" />
   <path vector-effect="${vectorEffect}" d="M18.988 13v4" />
   <path vector-effect="${vectorEffect}" d="M18.988 21h.01" />
   <circle vector-effect="${vectorEffect}" cx="12" cy="7" r="4" />

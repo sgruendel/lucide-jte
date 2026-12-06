@@ -20,8 +20,8 @@
   class="${IconAttributes.classAppend("lucide lucide-clock-arrow-up-icon lucide-clock-arrow-up", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M12 6v6l1.56.78" />
-  <path vector-effect="${vectorEffect}" d="M13.227 21.925a10 10 0 1 1 8.767-9.588" />
-  <path vector-effect="${vectorEffect}" d="m14 18 4-4 4 4" />
-  <path vector-effect="${vectorEffect}" d="M18 22v-8" />
+  <path vector-effect="${vectorEffect}" d="M12 6v6l2.229 1.114" />
+  <path vector-effect="${vectorEffect}" d="M18 15v6" />
+  <path vector-effect="${vectorEffect}" d="m21 18-3-3-3 3" />
+  <path vector-effect="${vectorEffect}" d="M21.92 13.265a10 10 0 1 0-8.073 8.565" />
 </svg>

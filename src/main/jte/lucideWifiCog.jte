@@ -26,10 +26,10 @@
   <path vector-effect="${vectorEffect}" d="m16.852 20.772-.383.924" />
   <path vector-effect="${vectorEffect}" d="m19.148 15.228.383-.923" />
   <path vector-effect="${vectorEffect}" d="m19.53 21.696-.382-.924" />
-  <path vector-effect="${vectorEffect}" d="M2 8.82a15 15 0 0120 0" />
+  <path vector-effect="${vectorEffect}" d="M2 8.82a15 15 0 0 1 20 0" />
   <path vector-effect="${vectorEffect}" d="m20.772 16.852.924-.383" />
   <path vector-effect="${vectorEffect}" d="m20.772 19.148.924.383" />
-  <path vector-effect="${vectorEffect}" d="M5 12.859a10 10 0 0110.18-2.342" />
-  <path vector-effect="${vectorEffect}" d="M8.5 16.429a5 5 0 011.998-1.2" />
+  <path vector-effect="${vectorEffect}" d="M5 12.859a10 10 0 0 1 10.18-2.342" />
+  <path vector-effect="${vectorEffect}" d="M8.5 16.429a5 5 0 0 1 1.998-1.2" />
   <circle vector-effect="${vectorEffect}" cx="18" cy="18" r="3" />
 </svg>

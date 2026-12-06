@@ -20,5 +20,5 @@
   class="${IconAttributes.classAppend("lucide lucide-letter-l-icon lucide-letter-l", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M6 4v15a1 1 0 001 1h11" />
+  <path vector-effect="${vectorEffect}" d="M6 4v15a1 1 0 0 0 1 1h11" />
 </svg>

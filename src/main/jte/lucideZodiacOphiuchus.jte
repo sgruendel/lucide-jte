@@ -20,6 +20,6 @@
   class="${IconAttributes.classAppend("lucide lucide-zodiac-ophiuchus-icon lucide-zodiac-ophiuchus", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M3 10A6.06 6.06 0 0 1 12 10 A6.06 6.06 0 0 0 21 10" />
+  <path vector-effect="${vectorEffect}" d="M3 10a6.06 6.06 0 0 1 9 0 6.06 6.06 0 0 0 9 0" />
   <path vector-effect="${vectorEffect}" d="M6 3v12a6 6 0 0 0 12 0V3" />
 </svg>

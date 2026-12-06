@@ -20,5 +20,5 @@
   class="${IconAttributes.classAppend("lucide lucide-thermometer-icon lucide-thermometer", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0Z" />
+  <path vector-effect="${vectorEffect}" d="M14 4v10.54a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0" />
 </svg>

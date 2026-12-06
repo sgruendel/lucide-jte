@@ -20,7 +20,7 @@
   class="${IconAttributes.classAppend("lucide lucide-credit-card-minus-icon lucide-credit-card-minus", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M22 13V7a2 2 0 00-2-2H4a2 2 0 00-2 2v10a2 2 0 002 2h8.536" />
+  <path vector-effect="${vectorEffect}" d="M22 13V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h8.536" />
   <path vector-effect="${vectorEffect}" d="M22 10H2" />
   <path vector-effect="${vectorEffect}" d="M6 14h2" />
   <path vector-effect="${vectorEffect}" d="M16 17h6" />

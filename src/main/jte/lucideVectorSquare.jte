@@ -20,10 +20,10 @@
   class="${IconAttributes.classAppend("lucide lucide-vector-square-icon lucide-vector-square", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M17.055 4.533a24 24 0 00-10.11 0" />
-  <path vector-effect="${vectorEffect}" d="M19.467 17.055a24 24 0 000-10.11" />
-  <path vector-effect="${vectorEffect}" d="M4.533 6.945a24 24 0 000 10.11" />
-  <path vector-effect="${vectorEffect}" d="M6.945 19.467a24 24 0 0010.11 0" />
+  <path vector-effect="${vectorEffect}" d="M17.055 4.533a24 24 0 0 0-10.11 0" />
+  <path vector-effect="${vectorEffect}" d="M19.467 17.055a24 24 0 0 0 0-10.11" />
+  <path vector-effect="${vectorEffect}" d="M4.533 6.945a24 24 0 0 0 0 10.11" />
+  <path vector-effect="${vectorEffect}" d="M6.945 19.467a24 24 0 0 0 10.11 0" />
   <circle vector-effect="${vectorEffect}" cx="19" cy="19" r="2" />
   <circle vector-effect="${vectorEffect}" cx="19" cy="5" r="2" />
   <circle vector-effect="${vectorEffect}" cx="5" cy="19" r="2" />

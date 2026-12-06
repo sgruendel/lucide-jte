@@ -20,10 +20,10 @@
   class="${IconAttributes.classAppend("lucide lucide-dome-icon lucide-dome", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M10 21v-3a2 2 0 014 0v3" />
+  <path vector-effect="${vectorEffect}" d="M10 21v-3a2 2 0 0 1 4 0v3" />
   <path vector-effect="${vectorEffect}" d="M12 2v2" />
   <path vector-effect="${vectorEffect}" d="M18 12v9" />
-  <path vector-effect="${vectorEffect}" d="M22 19a2 2 0 01-2 2H4a2 2 0 01-2-2v-6a1 1 0 011-1h18a1 1 0 011 1z" />
-  <path vector-effect="${vectorEffect}" d="M4 12a8 8 0 0116 0" />
+  <path vector-effect="${vectorEffect}" d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6a1 1 0 0 1 1-1h18a1 1 0 0 1 1 1z" />
+  <path vector-effect="${vectorEffect}" d="M4 12a8 8 0 0 1 16 0" />
   <path vector-effect="${vectorEffect}" d="M6 12v9" />
 </svg>

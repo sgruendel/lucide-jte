@@ -20,9 +20,9 @@
   class="${IconAttributes.classAppend("lucide lucide-send-horizontal-icon lucide-send-horizontal", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
+  <path vector-effect="${vectorEffect}" d="M22 12H6" />
   <path
     vector-effect="${vectorEffect}"
-    d="M3.714 3.048a.498.498 0 0 0-.683.627l2.843 7.627a2 2 0 0 1 0 1.396l-2.842 7.627a.498.498 0 0 0 .682.627l18-8.5a.5.5 0 0 0 0-.904z"
+    d="M3.1 5.43a1 1 0 0 1 1.28-1.35l17 7a1 1 0 0 1 0 1.84l-17 7a1 1 0 0 1-1.28-1.35l2.5-5.28a3 3 0 0 0 0-2.58z"
   />
-  <path vector-effect="${vectorEffect}" d="M6 12h16" />
 </svg>

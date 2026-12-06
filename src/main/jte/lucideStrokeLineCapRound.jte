@@ -22,6 +22,6 @@
 >
   <path vector-effect="${vectorEffect}" d="M13.99 12H14" />
   <path vector-effect="${vectorEffect}" d="M2 12h2" />
-  <path vector-effect="${vectorEffect}" d="M2 4h12a8 8 0 010 16H2" />
+  <path vector-effect="${vectorEffect}" d="M2 4h12a8 8 0 0 1 0 16H2" />
   <path vector-effect="${vectorEffect}" d="M8 12h2" />
 </svg>

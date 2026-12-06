@@ -20,9 +20,9 @@
   class="${IconAttributes.classAppend("lucide lucide-user-group-icon lucide-user-group", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M17 21v-1a2 2 0 00-2-2H9a2 2 0 00-2 2v1" />
-  <path vector-effect="${vectorEffect}" d="M19 10h1a2 2 0 012 2v1" />
-  <path vector-effect="${vectorEffect}" d="M5 10H4a2 2 0 00-2 2v1" />
+  <path vector-effect="${vectorEffect}" d="M17 21v-1a2 2 0 0 0-2-2H9a2 2 0 0 0-2 2v1" />
+  <path vector-effect="${vectorEffect}" d="M19 10h1a2 2 0 0 1 2 2v1" />
+  <path vector-effect="${vectorEffect}" d="M5 10H4a2 2 0 0 0-2 2v1" />
   <circle vector-effect="${vectorEffect}" cx="12" cy="11" r="3" />
   <circle vector-effect="${vectorEffect}" cx="18" cy="4" r="2" />
   <circle vector-effect="${vectorEffect}" cx="6" cy="4" r="2" />

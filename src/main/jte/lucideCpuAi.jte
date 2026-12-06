@@ -34,6 +34,6 @@
   <path vector-effect="${vectorEffect}" d="M7 20v2" />
   <path vector-effect="${vectorEffect}" d="M7 2v2" />
   <path vector-effect="${vectorEffect}" d="M8 13h4" />
-  <path vector-effect="${vectorEffect}" d="M8 15v-4a2 2 0 014 0v4" />
+  <path vector-effect="${vectorEffect}" d="M8 15v-4a2 2 0 0 1 4 0v4" />
   <rect vector-effect="${vectorEffect}" x="4" y="4" width="16" height="16" rx="2" />
 </svg>

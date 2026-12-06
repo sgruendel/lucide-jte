@@ -20,15 +20,15 @@
   class="${IconAttributes.classAppend("lucide lucide-calendar-check-2-icon lucide-calendar-check-2", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M 19 3 L 5 3" />
-  <path vector-effect="${vectorEffect}" d="M 21 13 L 21 5" />
-  <path vector-effect="${vectorEffect}" d="M 21 5 A2 2 0 0 0 19 3" />
-  <path vector-effect="${vectorEffect}" d="M 3 19 A2 2 0 0 0 5 21" />
-  <path vector-effect="${vectorEffect}" d="M 3 5 L 3 19" />
-  <path vector-effect="${vectorEffect}" d="M 5 3 A2 2 0 0 0 3 5" />
+  <path vector-effect="${vectorEffect}" d="M19 3H5" />
+  <path vector-effect="${vectorEffect}" d="M21 13V5" />
+  <path vector-effect="${vectorEffect}" d="M21 5a2 2 0 0 0-2-2" />
+  <path vector-effect="${vectorEffect}" d="M3 19a2 2 0 0 0 2 2" />
+  <path vector-effect="${vectorEffect}" d="M3 5v14" />
+  <path vector-effect="${vectorEffect}" d="M5 3a2 2 0 0 0-2 2" />
   <path vector-effect="${vectorEffect}" d="m16 19 2 2 4-4" />
   <path vector-effect="${vectorEffect}" d="M16 2v3" />
   <path vector-effect="${vectorEffect}" d="M3 9h18" />
-  <path vector-effect="${vectorEffect}" d="M5 21 L12.5 21" />
+  <path vector-effect="${vectorEffect}" d="M5 21h7.5" />
   <path vector-effect="${vectorEffect}" d="M8 2v3" />
 </svg>

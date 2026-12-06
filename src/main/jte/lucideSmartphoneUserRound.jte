@@ -20,8 +20,8 @@
   class="${IconAttributes.classAppend("lucide lucide-smartphone-user-round-icon lucide-smartphone-user-round", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M10 22H6a2 2 0 01-2-2V4a2 2 0 012-2h10a2 2 0 012 2v4" />
-  <path vector-effect="${vectorEffect}" d="M11 18h.01" />
-  <path vector-effect="${vectorEffect}" d="M22 22a4 4 0 00-8 0" />
-  <circle vector-effect="${vectorEffect}" cx="18" cy="15" r="3" />
+  <path vector-effect="${vectorEffect}" d="M10 18h.01" />
+  <path vector-effect="${vectorEffect}" d="M21 22a4 4 0 0 0-8 0" />
+  <path vector-effect="${vectorEffect}" d="M9 22H6a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v4" />
+  <circle vector-effect="${vectorEffect}" cx="17" cy="15" r="3" />
 </svg>

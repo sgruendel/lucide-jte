@@ -20,12 +20,12 @@
   class="${IconAttributes.classAppend("lucide lucide-sunset-icon lucide-sunset", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M12 10V2" />
-  <path vector-effect="${vectorEffect}" d="m4.93 10.93 1.41 1.41" />
-  <path vector-effect="${vectorEffect}" d="M2 18h2" />
-  <path vector-effect="${vectorEffect}" d="M20 18h2" />
-  <path vector-effect="${vectorEffect}" d="m19.07 10.93-1.41 1.41" />
-  <path vector-effect="${vectorEffect}" d="M22 22H2" />
-  <path vector-effect="${vectorEffect}" d="m16 6-4 4-4-4" />
-  <path vector-effect="${vectorEffect}" d="M16 18a4 4 0 0 0-8 0" />
+  <path vector-effect="${vectorEffect}" d="M12 9V3" />
+  <path vector-effect="${vectorEffect}" d="m15 6-3 3-3-3" />
+  <path vector-effect="${vectorEffect}" d="M16 17a4 4 0 0 0-8 0" />
+  <path vector-effect="${vectorEffect}" d="m19.07 9.93-1.41 1.41" />
+  <path vector-effect="${vectorEffect}" d="M2 17h2" />
+  <path vector-effect="${vectorEffect}" d="M20 17h2" />
+  <path vector-effect="${vectorEffect}" d="M22 21H2" />
+  <path vector-effect="${vectorEffect}" d="m4.93 9.93 1.41 1.41" />
 </svg>

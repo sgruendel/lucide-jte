@@ -20,11 +20,11 @@
   class="${IconAttributes.classAppend("lucide lucide-satellite-dish-icon lucide-satellite-dish", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M18 12a6 6 0 00-6-6" />
+  <path vector-effect="${vectorEffect}" d="M18 12a6 6 0 0 0-6-6" />
   <path
     vector-effect="${vectorEffect}"
-    d="M2.824 10.459a8 8 0 0010.717 10.717c.558-.276.623-1.012.183-1.452l-9.448-9.448c-.44-.44-1.176-.375-1.452.183"
+    d="M2.824 10.459a8 8 0 0 0 10.717 10.717c.558-.276.623-1.012.183-1.452l-9.448-9.448c-.44-.44-1.176-.375-1.452.183"
   />
-  <path vector-effect="${vectorEffect}" d="M22 12A10 10 0 0012 2" />
+  <path vector-effect="${vectorEffect}" d="M22 12A10 10 0 0 0 12 2" />
   <path vector-effect="${vectorEffect}" d="m9 15 4-4" />
 </svg>

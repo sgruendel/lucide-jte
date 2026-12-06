@@ -20,7 +20,7 @@
   class="${IconAttributes.classAppend("lucide lucide-test-tube-icon lucide-test-tube", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5c-1.4 0-2.5-1.1-2.5-2.5V2" />
+  <path vector-effect="${vectorEffect}" d="M14.5 2v17.5c0 1.4-1.1 2.5-2.5 2.5s-2.5-1.1-2.5-2.5V2" />
   <path vector-effect="${vectorEffect}" d="M8.5 2h7" />
   <path vector-effect="${vectorEffect}" d="M14.5 16h-5" />
 </svg>

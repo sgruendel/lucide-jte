@@ -20,7 +20,7 @@
   class="${IconAttributes.classAppend("lucide lucide-monitor-pc-icon lucide-monitor-pc", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M10 15H4a2 2 0 01-2-2V7a2 2 0 012-2h6" />
+  <path vector-effect="${vectorEffect}" d="M10 15H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h6" />
   <path vector-effect="${vectorEffect}" d="M10 19H5" />
   <path vector-effect="${vectorEffect}" d="M14 11h8" />
   <path vector-effect="${vectorEffect}" d="M14 7h8" />

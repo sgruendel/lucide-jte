@@ -20,8 +20,8 @@
   class="${IconAttributes.classAppend("lucide lucide-diagram-flow-horizontal-icon lucide-diagram-flow-horizontal", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M8 12h.5a3.5 3.5 0 013.5 3.5 3.5 3.5 0 003.5 3.5h.5" />
-  <path vector-effect="${vectorEffect}" d="M8.5 12A3.5 3.5 0 0012 8.5 3.5 3.5 0 0115.5 5h.5" />
+  <path vector-effect="${vectorEffect}" d="M8 12h.5a3.5 3.5 0 0 1 3.5 3.5 3.5 3.5 0 0 0 3.5 3.5h.5" />
+  <path vector-effect="${vectorEffect}" d="M8.5 12A3.5 3.5 0 0 0 12 8.5 3.5 3.5 0 0 1 15.5 5h.5" />
   <rect vector-effect="${vectorEffect}" x="16" y="16" width="6" height="6" rx="1" />
   <rect vector-effect="${vectorEffect}" x="16" y="2" width="6" height="6" rx="1" />
   <rect vector-effect="${vectorEffect}" x="2" y="9" width="6" height="6" rx="1" />

@@ -20,6 +20,6 @@
   class="${IconAttributes.classAppend("lucide lucide-pound-sterling-icon lucide-pound-sterling", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M17 18a2 2 0 01-2 2H5a3 3 0 003-3V8a4 4 0 018 0" />
+  <path vector-effect="${vectorEffect}" d="M17 18a2 2 0 0 1-2 2H5a3 3 0 0 0 3-3V8a4 4 0 0 1 8 0" />
   <path vector-effect="${vectorEffect}" d="M6 12h7" />
 </svg>

@@ -21,7 +21,7 @@
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
   <path vector-effect="${vectorEffect}" d="M11 10h2" />
-  <path vector-effect="${vectorEffect}" d="M19 21V10a7 7 0 00-14 0v11" />
+  <path vector-effect="${vectorEffect}" d="M19 21V10a7 7 0 0 0-14 0v11" />
   <path vector-effect="${vectorEffect}" d="M2 21h20" />
   <path vector-effect="${vectorEffect}" d="M9 14h6" />
 </svg>

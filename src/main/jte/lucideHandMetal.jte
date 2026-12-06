@@ -20,7 +20,7 @@
   class="${IconAttributes.classAppend("lucide lucide-hand-metal-icon lucide-hand-metal", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M18 12.5V10a2 2 0 0 0-2-2a2 2 0 0 0-2 2v1.4" />
+  <path vector-effect="${vectorEffect}" d="M18 12.5V10a2 2 0 0 0-2-2 2 2 0 0 0-2 2v1.4" />
   <path vector-effect="${vectorEffect}" d="M14 11V9a2 2 0 1 0-4 0v2" />
   <path vector-effect="${vectorEffect}" d="M10 10.5V5a2 2 0 1 0-4 0v9" />
   <path
