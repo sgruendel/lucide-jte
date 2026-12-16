@@ -20,8 +20,8 @@
   class="${IconAttributes.classAppend("lucide lucide-camcorder-icon lucide-camcorder", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M12 14.472V18a2 2 0 01-2 2H5.914a2 2 0 01-2-2v-3.606" />
-  <path vector-effect="${vectorEffect}" d="M12 16h8a2 2 0 002-2v-4a2 2 0 00-2-2h-6.341" />
+  <path vector-effect="${vectorEffect}" d="M12 14.472V18a2 2 0 0 1-2 2H5.914a2 2 0 0 1-2-2v-3.606" />
+  <path vector-effect="${vectorEffect}" d="M12 16h8a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-6.341" />
   <circle vector-effect="${vectorEffect}" cx="8" cy="10" r="2" />
   <circle vector-effect="${vectorEffect}" cx="8" cy="10" r="6" />
 </svg>

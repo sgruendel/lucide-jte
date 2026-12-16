@@ -20,10 +20,10 @@
   class="${IconAttributes.classAppend("lucide lucide-camcorder-off-icon lucide-camcorder-off", options.attrs())}"
   $unsafe{IconAttributes.attrs(options.attrs())}
 >
-  <path vector-effect="${vectorEffect}" d="M10 10a2 2 0 11-2-2" />
-  <path vector-effect="${vectorEffect}" d="M10.002 4.344A6 6 0 0113.659 8H20a2 2 0 012 2v4a2 2 0 01-.767 1.575" />
-  <path vector-effect="${vectorEffect}" d="M12 14.472V18a2 2 0 01-2 2H5.914a2 2 0 01-2-2v-3.606" />
+  <path vector-effect="${vectorEffect}" d="M10 10a2 2 0 1 1-2-2" />
+  <path vector-effect="${vectorEffect}" d="M10.002 4.344A6 6 0 0 1 13.659 8H20a2 2 0 0 1 2 2v4a2 2 0 0 1-.767 1.575" />
+  <path vector-effect="${vectorEffect}" d="M12 14.472V18a2 2 0 0 1-2 2H5.914a2 2 0 0 1-2-2v-3.606" />
   <path vector-effect="${vectorEffect}" d="M12 16h4" />
-  <path vector-effect="${vectorEffect}" d="M13.123 13.123a6 6 0 11-8.246-8.246" />
+  <path vector-effect="${vectorEffect}" d="M13.123 13.123a6 6 0 1 1-8.246-8.246" />
   <path vector-effect="${vectorEffect}" d="m2 2 20 20" />
 </svg>
