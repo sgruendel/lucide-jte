@@ -95,7 +95,7 @@ precompiled templates, supply a dedicated engine configured with package name
 precompiled rendering needs no additional JTE dependency.
 
 If your application compiles JTE templates at runtime, such as during development,
-add `gg.jte:jte` explicitly. This library excludes that compiler dependency:
+add `gg.jte:jte` explicitly. This library does not include that compiler dependency:
 
 ```xml
 <dependency>
@@ -113,18 +113,32 @@ Icons start with Lucide's defaults:
 
 | Option | Default |
 | --- | --- |
-| `size` | `24` |
+| `size` | `"24"` |
 | `fill` | `"none"` |
 | `color` | `"currentColor"` |
-| `strokeWidth` | `2` |
+| `strokeWidth` | `"2"` |
 | `nonScalingStroke` | `false` |
 | `attrs` | Empty map |
 
 Fluent methods return new icons: `size`, `fill`, `color`,
 `strokeWidth`, `nonScalingStroke`, `attrs`, `attr`, and `cssClass`.
 CSS classes use `cssClass(...)` because `class` is a Java keyword.
-The size must be positive, stroke width nonnegative, and fill/color non-null.
-`nonScalingStroke(true)` keeps the stroke at `strokeWidth` pixels on screen at any size,
+Both `fill` and `color` must be non-null.
+
+On both `Icon` and `IconOptions`, `size` and `strokeWidth` accept `int`, `double`, or `String`.
+`size` sets both width and height. The `IconOptions.size()` and `IconOptions.strokeWidth()`
+accessors return `String`, even for numeric inputs.
+
+Numeric inputs must be finite, with a positive size and a nonnegative stroke width.
+Strings must be non-null and non-blank. They are escaped for HTML, and the browser
+interprets the SVG or CSS value.
+
+```java
+lucideCheck().size(16.5).strokeWidth(1.5);
+lucideCheck().size("1em").strokeWidth("var(--icon-stroke, 2)");
+```
+
+`nonScalingStroke(true)` keeps the on-screen stroke width constant when resizing the icon,
 using `vector-effect="non-scaling-stroke"` like Lucide's framework packages.
 
 ```java
@@ -132,7 +146,7 @@ var icon = lucideCheck()
     .size(16)
     .strokeWidth(2)
     .nonScalingStroke(true)
-    .attrs(Map.of("class", "size-4", "aria-label", "Save"))
+    .attrs(Map.of("class", "size-4", "role", "img", "aria-label", "Save"))
     .attr("data-action", "save");
 ```
 
@@ -151,13 +165,16 @@ values are not deep-copied. A null map in the record constructor means an empty 
 
 - String and numeric values become escaped attribute values.
 - Boolean `true` emits an attribute without a value.
-- Boolean `false` and null omit an attribute.
+- Attribute names are validated regardless of their value. Boolean `false` and `null`
+  omit otherwise valid attributes.
 - Use strings `"true"` and `"false"` for ARIA and `focusable` values.
 - `class` is appended to the built-in Lucide classes and rendered once.
-- Attribute names are validated, and values are escaped before rendering.
 
 Use options for SVG properties such as width, fill, color, and stroke width;
 reserve `attrs` for additional attributes such as class, role, ARIA, and data attributes.
+Rendering fails for names the icon already sets (`xmlns`, `width`, `height`, `viewBox`,
+`fill`, `stroke`, `stroke-width`, `stroke-linecap`, and `stroke-linejoin`), because
+browsers would ignore the duplicate. Write `class` in lowercase.
 Inline event handler values remain JavaScript code; escaping preserves attribute
 syntax and does not make untrusted JavaScript safe.
 
@@ -168,9 +185,12 @@ so screen readers skip decorative icons. Setting any `aria-*`, `role`, or `title
 attribute removes the default. Names are matched case-insensitively.
 
 ```java
-lucideTrash().attr("aria-label", "Delete");  // announced, no aria-hidden
-lucideTrash().attr("aria-hidden", null);     // neither hidden nor labelled
+lucideTrash().attr("role", "img").attr("aria-label", "Delete");  // announced as an image
+lucideTrash().attr("aria-hidden", null);                         // neither hidden nor labelled
 ```
+
+For a standalone icon that conveys meaning, set both `role="img"` and `aria-label`.
+Without the role, some screen readers do not announce the label of an inline SVG.
 
 When an icon sits inside a button or link, label the button instead of the icon:
 

@@ -19,8 +19,18 @@ public final class Icon implements JteModel {
         this.options = Objects.requireNonNull(options, "options");
     }
 
-    /** Returns an icon with the given width and height. */
+    /** Returns an icon with a positive width and height in pixels. */
     public Icon size(int size) {
+        return new Icon(renderer, options.size(size));
+    }
+
+    /** Returns an icon with a finite, positive width and height in pixels. */
+    public Icon size(double size) {
+        return new Icon(renderer, options.size(size));
+    }
+
+    /** Returns an icon with a non-blank SVG size such as {@code "1em"} for both width and height. */
+    public Icon size(String size) {
         return new Icon(renderer, options.size(size));
     }
 
@@ -34,8 +44,18 @@ public final class Icon implements JteModel {
         return new Icon(renderer, options.color(color));
     }
 
-    /** Returns an icon with the given stroke width. */
+    /** Returns an icon with a nonnegative stroke width. */
     public Icon strokeWidth(int strokeWidth) {
+        return new Icon(renderer, options.strokeWidth(strokeWidth));
+    }
+
+    /** Returns an icon with a finite, nonnegative stroke width. */
+    public Icon strokeWidth(double strokeWidth) {
+        return new Icon(renderer, options.strokeWidth(strokeWidth));
+    }
+
+    /** Returns an icon with a non-blank SVG stroke width such as {@code "var(--icon-stroke)"}. */
+    public Icon strokeWidth(String strokeWidth) {
         return new Icon(renderer, options.strokeWidth(strokeWidth));
     }
 

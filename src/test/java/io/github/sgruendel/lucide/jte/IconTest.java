@@ -24,6 +24,27 @@ class IconTest {
     }
 
     @Test
+    void rendersFractionalAndCssDimensions() {
+        var fractional = lucideCheck().size(16.5).strokeWidth(1.25).render();
+        assertTrue(fractional.contains(" width=\"16.5\""));
+        assertTrue(fractional.contains(" height=\"16.5\""));
+        assertTrue(fractional.contains(" stroke-width=\"1.25\""));
+
+        var css = lucideCheck().size("1em").strokeWidth("var(--icon-stroke, 2)").render();
+        assertTrue(css.contains(" width=\"1em\""));
+        assertTrue(css.contains(" height=\"1em\""));
+        assertTrue(css.contains(" stroke-width=\"var(--icon-stroke, 2)\""));
+    }
+
+    @Test
+    void escapesStringDimensionsAsAttributeValues() {
+        var html = lucideCheck().size("1\" & 2").strokeWidth("3\" & 4").render();
+        assertTrue(html.contains(" width=\"1&#34; &amp; 2\""));
+        assertTrue(html.contains(" height=\"1&#34; &amp; 2\""));
+        assertTrue(html.contains(" stroke-width=\"3&#34; &amp; 4\""));
+    }
+
+    @Test
     void stylesProduceIndependentIconsAndCopyAttributeMaps() {
         var base = lucideCheck();
         var original = base.render();

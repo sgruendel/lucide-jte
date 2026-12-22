@@ -50,7 +50,7 @@ class LucideIconTest {
         assertFalse(html.contains(" hidden"));
         assertFalse(html.contains(" title="));
         assertTrue(html.contains("data-count=\"3\""));
-        assertTrue(html.contains("onclick=\"alert(\\x27x\\x27)\""));
+        assertTrue(html.contains("onclick=\"alert(&#39;x&#39;)\""));
         assertFalse(icons.lucideCheck(IconOptions.DEFAULT.attr("class", false)).render().contains("lucide-check false"));
     }
 
@@ -67,6 +67,29 @@ class LucideIconTest {
         assertEquals(1, explicit.split("aria-hidden", -1).length - 1);
         assertTrue(explicit.contains("aria-hidden=\"false\""));
         assertFalse(icons.lucideCheck(IconOptions.DEFAULT.attr("aria-hidden", null)).render().contains("aria-hidden"));
+    }
+
+    @Test
+    void eventHandlersKeepTheirJavaScriptAndCannotLeaveTheAttribute() {
+        var html = icons.lucideCheck(IconOptions.DEFAULT.attr("onclick", "a(\"x\") && b('\\n')")).render();
+        assertTrue(html.contains("onclick=\"a(&#34;x&#34;) &amp;&amp; b(&#39;\\n&#39;)\""), html);
+    }
+
+    @Test
+    void strokeWidthRendersDecimalsWithoutTrailingZerosOrExponents() {
+        var expected = Map.of(0.0, "0", -0.0, "0", 1.5, "1.5", 2.0, "2", 100.0, "100", 0.0001, "0.0001");
+        expected.forEach((width, text) -> assertTrue(icons.lucideCheck(IconOptions.DEFAULT.strokeWidth(width))
+                .render().contains(" stroke-width=\"" + text + "\""), text));
+    }
+
+    @Test
+    void rejectsAttributesTheIconAlreadySets() {
+        for (var name : List.of("xmlns", "width", "height", "viewBox", "fill", "stroke", "stroke-width",
+                "stroke-linecap", "stroke-linejoin", "Stroke-Width", "CLASS")) {
+            var failure = assertThrows(TemplateException.class,
+                    () -> icons.lucideCheck(IconOptions.DEFAULT.attr(name, "1")).render(), name);
+            assertInstanceOf(IllegalArgumentException.class, failure.getCause());
+        }
     }
 
     @Test

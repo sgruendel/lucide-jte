@@ -1,5 +1,6 @@
 package io.github.sgruendel.lucide.jte;
 
+import java.math.BigDecimal;
 import java.util.Collections;
 import java.util.LinkedHashMap;
 import java.util.Map;
@@ -9,26 +10,28 @@ import java.util.Objects;
  * Immutable SVG options shared by every Lucide icon. Attribute maps are copied;
  * values retain their normal JTE attribute semantics (strings, booleans, or null).
  *
- * @param size icon width and height, in pixels; must be positive
+ * @param size non-blank SVG width and height, such as {@code "24"} or {@code "1em"}
  * @param fill SVG fill, normally {@code "none"}
  * @param color SVG stroke color, normally {@code "currentColor"}
- * @param strokeWidth stroke width; must be nonnegative
+ * @param strokeWidth non-blank SVG stroke width, such as {@code "1.5"} or {@code "2px"}
  * @param nonScalingStroke whether to keep the on-screen stroke width constant when resizing,
  *        using {@code vector-effect="non-scaling-stroke"}
- * @param attrs extra HTML attributes; null means no extra attributes
+ * @param attrs extra HTML attributes; null means no extra attributes. Rendering rejects names
+ *        the icon already sets, such as {@code width} or {@code stroke-width}
  */
-public record IconOptions(int size, String fill, String color, int strokeWidth,
+public record IconOptions(String size, String fill, String color, String strokeWidth,
                           boolean nonScalingStroke, Map<String, ?> attrs) {
 
     /** Default Lucide options: 24 pixels, no fill, currentColor, stroke width 2. */
-    public static final IconOptions DEFAULT = new IconOptions(24, "none", "currentColor", 2, false, Map.of());
+    public static final IconOptions DEFAULT = new IconOptions("24", "none", "currentColor", "2", false, Map.of());
 
+    /** Creates options with non-blank SVG values for size and stroke width. */
     public IconOptions {
-        if (size <= 0) {
-            throw new IllegalArgumentException("Icon size must be positive");
+        if (Objects.requireNonNull(size, "size").isBlank()) {
+            throw new IllegalArgumentException("Icon size must not be blank");
         }
-        if (strokeWidth < 0) {
-            throw new IllegalArgumentException("Stroke width must be nonnegative");
+        if (Objects.requireNonNull(strokeWidth, "strokeWidth").isBlank()) {
+            throw new IllegalArgumentException("Stroke width must not be blank");
         }
         Objects.requireNonNull(fill, "fill");
         Objects.requireNonNull(color, "color");
@@ -41,8 +44,48 @@ public record IconOptions(int size, String fill, String color, int strokeWidth,
         }
     }
 
-    /** Returns options with the given width and height. */
+    /** Creates options with a positive size and a nonnegative stroke width. */
+    public IconOptions(int size, String fill, String color, int strokeWidth,
+                       boolean nonScalingStroke, Map<String, ?> attrs) {
+        this((double) size, fill, color, strokeWidth, nonScalingStroke, attrs);
+    }
+
+    /** Creates options with finite numeric dimensions, allowing fractional values. */
+    public IconOptions(double size, String fill, String color, double strokeWidth,
+                       boolean nonScalingStroke, Map<String, ?> attrs) {
+        this(formatSize(size), fill, color, formatStrokeWidth(strokeWidth), nonScalingStroke, attrs);
+    }
+
+    private static String formatSize(double size) {
+        if (!Double.isFinite(size) || size <= 0) {
+            throw new IllegalArgumentException("Icon size must be finite and positive");
+        }
+        return number(size);
+    }
+
+    private static String formatStrokeWidth(double strokeWidth) {
+        if (!Double.isFinite(strokeWidth) || strokeWidth < 0) {
+            throw new IllegalArgumentException("Stroke width must be finite and nonnegative");
+        }
+        return number(strokeWidth);
+    }
+
+    private static String number(double value) {
+        return BigDecimal.valueOf(value).stripTrailingZeros().toPlainString();
+    }
+
+    /** Returns options with a positive width and height in pixels. */
     public IconOptions size(int size) {
+        return size((double) size);
+    }
+
+    /** Returns options with a finite, positive width and height in pixels. */
+    public IconOptions size(double size) {
+        return size(formatSize(size));
+    }
+
+    /** Returns options with a non-blank SVG size such as {@code "1em"} for both width and height. */
+    public IconOptions size(String size) {
         return new IconOptions(size, fill, color, strokeWidth, nonScalingStroke, attrs);
     }
 
@@ -56,8 +99,18 @@ public record IconOptions(int size, String fill, String color, int strokeWidth,
         return new IconOptions(size, fill, color, strokeWidth, nonScalingStroke, attrs);
     }
 
-    /** Returns options with the given stroke width. */
+    /** Returns options with a nonnegative stroke width. */
     public IconOptions strokeWidth(int strokeWidth) {
+        return strokeWidth((double) strokeWidth);
+    }
+
+    /** Returns options with a finite, nonnegative stroke width. */
+    public IconOptions strokeWidth(double strokeWidth) {
+        return strokeWidth(formatStrokeWidth(strokeWidth));
+    }
+
+    /** Returns options with a non-blank SVG stroke width such as {@code "var(--icon-stroke)"}. */
+    public IconOptions strokeWidth(String strokeWidth) {
         return new IconOptions(size, fill, color, strokeWidth, nonScalingStroke, attrs);
     }
 

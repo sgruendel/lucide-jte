@@ -51,24 +51,11 @@
             <artifactId>jte-runtime</artifactId>
             <version>${jte.version}</version>
         </dependency>
-        <!-- JTE 3.2.4 bundles gg.jte.models.runtime in jte-models; the separate
-             jte-models-runtime module is introduced upstream after this release.
-             jte and jte-extension-api are excluded: they are only needed by the generator at
-             build time, where jte-models is declared as a jte-maven-plugin dependency. -->
+        <!-- Runtime only: the generator (jte-models) is a jte-maven-plugin dependency below. -->
         <dependency>
             <groupId>gg.jte</groupId>
-            <artifactId>jte-models</artifactId>
+            <artifactId>jte-models-runtime</artifactId>
             <version>${jte.version}</version>
-            <exclusions>
-                <exclusion>
-                    <groupId>gg.jte</groupId>
-                    <artifactId>jte</artifactId>
-                </exclusion>
-                <exclusion>
-                    <groupId>gg.jte</groupId>
-                    <artifactId>jte-extension-api</artifactId>
-                </exclusion>
-            </exclusions>
         </dependency>
         <dependency>
             <groupId>org.junit.jupiter</groupId>

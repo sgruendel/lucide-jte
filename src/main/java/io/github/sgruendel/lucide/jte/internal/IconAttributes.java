@@ -2,7 +2,9 @@ package io.github.sgruendel.lucide.jte.internal;
 
 import gg.jte.TemplateOutput;
 import gg.jte.html.escape.Escape;
+import java.util.Locale;
 import java.util.Map;
+import java.util.Set;
 import java.util.regex.Pattern;
 
 /** HTML attribute rendering used by the generated icon templates. */
@@ -17,6 +19,10 @@ public final class IconAttributes {
                     + "\\x{7FFFE}\\x{7FFFF}\\x{8FFFE}\\x{8FFFF}\\x{9FFFE}\\x{9FFFF}\\x{AFFFE}\\x{AFFFF}"
                     + "\\x{BFFFE}\\x{BFFFF}\\x{CFFFE}\\x{CFFFF}\\x{DFFFE}\\x{DFFFF}\\x{EFFFE}\\x{EFFFF}"
                     + "\\x{FFFFE}\\x{FFFFF}\\x{10FFFE}\\x{10FFFF}]).+$");
+
+    // Set by the icon templates; browsers ignore duplicates, so these would silently have no effect.
+    private static final Set<String> RESERVED_NAMES = Set.of("xmlns", "width", "height", "viewbox",
+            "fill", "stroke", "stroke-width", "stroke-linecap", "stroke-linejoin");
 
     /**
      * Appends the {@code class} attribute from the map to a base class string. If the map does
@@ -55,6 +61,7 @@ public final class IconAttributes {
      *
      * @param attrs the attribute map
      * @return the rendered attributes
+     * @throws IllegalArgumentException if a name is invalid or already set by the icon
      */
     public static String attrs(final Map<String, ?> attrs) {
         final var output = new StringBuilder();
@@ -65,16 +72,20 @@ public final class IconAttributes {
             if (!HTML_ATTR_NAME.matcher(name).matches()) {
                 throw new IllegalArgumentException("Illegal HTML attribute name " + name);
             }
+            if (RESERVED_NAMES.contains(name.toLowerCase(Locale.ROOT))) {
+                throw new IllegalArgumentException("Attribute " + name
+                        + " is already set by the icon; use the icon options where available");
+            }
+            if (name.equalsIgnoreCase("class") && !name.equals("class")) {
+                throw new IllegalArgumentException("Attribute " + name + " must be lowercase: class");
+            }
             if (name.equals("class") || value == null || Boolean.FALSE.equals(value)) return;
             output.append(' ').append(name);
             if (!Boolean.TRUE.equals(value)) {
                 output.append("=\"");
-                var escaped = new AttributeOutput(output);
-                if (name.regionMatches(true, 0, "on", 0, 2)) {
-                    Escape.javaScriptAttribute(value.toString(), escaped);
-                } else {
-                    Escape.htmlAttribute(value.toString(), escaped);
-                }
+                // Event handlers are complete scripts, not values inside a JavaScript string,
+                // so they need HTML escaping too; JavaScript escaping would break their quotes.
+                Escape.htmlAttribute(value.toString(), new AttributeOutput(output));
                 output.append('"');
             }
         });
