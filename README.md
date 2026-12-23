@@ -178,6 +178,16 @@ browsers would ignore the duplicate. Write `class` in lowercase.
 Inline event handler values remain JavaScript code; escaping preserves attribute
 syntax and does not make untrusted JavaScript safe.
 
+## Java serialization
+
+`Icon` and `IconOptions` implement `Serializable`, so you can include them in a
+session-backed model such as a flash message. Every non-null custom attribute
+value must also be serializable. Otherwise, `ObjectOutputStream.writeObject`
+throws `NotSerializableException` and the write fails.
+
+An icon is stored by name along with its options. The library version that
+reads the session must still provide that icon under the same name.
+
 ## Accessibility
 
 Like Lucide's React components, icons render with `aria-hidden="true"` by default,
