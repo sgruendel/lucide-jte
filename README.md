@@ -185,8 +185,9 @@ session-backed model such as a flash message. Every non-null custom attribute
 value must also be serializable. Otherwise, `ObjectOutputStream.writeObject`
 throws `NotSerializableException` and the write fails.
 
-An icon is stored by name along with its options. The library version that
-reads the session must still provide that icon under the same name.
+An icon is stored by name along with its options. If a library upgrade renames
+or removes the icon, deserialization falls back to `lucideCircleQuestionMark()`
+with the original styling and attributes. The rest of the flash message stays intact.
 
 ## Accessibility
 

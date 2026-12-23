@@ -7,6 +7,7 @@ import java.io.IOException;
 import java.io.NotSerializableException;
 import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
+import java.io.Serializable;
 import static io.github.sgruendel.lucide.jte.LucideIcons.*;
 import static org.junit.jupiter.api.Assertions.*;
 
@@ -26,6 +27,35 @@ class IconSerializationTest {
                 .attr("aria-label", "Saved & closed").attr("data-count", 3)
                 .attr("hidden", false).attr("title", null);
         assertEquals(icon.render(), ((Icon) roundTrip(icon)).render());
+    }
+
+    @Test
+    void missingIconFallsBackWithoutLosingTheFlashMessageOrOptions() throws Exception {
+        record FlashMessage(String text, Icon icon) implements Serializable {}
+
+        var options = IconOptions.DEFAULT.size("1em").color("blue").cssClass("notice")
+                .attr("aria-label", "Information").attr("data-count", 3);
+        var message = new FlashMessage("Changes saved", lucideInfo(options));
+        var bytes = new ByteArrayOutputStream();
+        // Simulate a session written by a version that had a different icon name.
+        try (var output = new ObjectOutputStream(bytes) {
+            {
+                enableReplaceObject(true);
+            }
+
+            @Override
+            protected Object replaceObject(Object value) {
+                return "INFO".equals(value) ? "REMOVED_ICON" : value;
+            }
+        }) {
+            output.writeObject(message);
+        }
+
+        try (var input = new ObjectInputStream(new ByteArrayInputStream(bytes.toByteArray()))) {
+            var restored = (FlashMessage) input.readObject();
+            assertEquals(message.text(), restored.text());
+            assertEquals(lucideCircleQuestionMark(options).render(), restored.icon().render());
+        }
     }
 
     @Test
