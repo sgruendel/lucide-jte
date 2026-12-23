@@ -92,6 +92,7 @@ No Central or GPG secrets are required in GitHub Actions.
    ```sh
    git add pom.xml README.md examples/consumer/pom.xml package.json package-lock.json
    git add src/main/jte src/main/java/io/github/sgruendel/lucide/jte/LucideIcons.java
+   git add src/main/java/io/github/sgruendel/lucide/jte/IconRenderer.java
    git add src/main/resources/META-INF/lucide-jte.properties THIRD-PARTY-LICENSES/LUCIDE.txt
    git commit -m "chore(release): prepare 1.70.0"
    git push origin main
@@ -134,5 +135,6 @@ version for the library release and README.
 Review renamed or removed Java methods and the generated diff before publishing.
 Alongside the release files, stage changes under `src/main/jte/`,
 `src/main/java/io/github/sgruendel/lucide/jte/LucideIcons.java`,
+`src/main/java/io/github/sgruendel/lucide/jte/IconRenderer.java`,
 `src/main/resources/META-INF/lucide-jte.properties`, and
 `THIRD-PARTY-LICENSES/LUCIDE.txt`.

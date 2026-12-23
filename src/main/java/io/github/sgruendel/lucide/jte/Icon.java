@@ -2,21 +2,60 @@ package io.github.sgruendel.lucide.jte;
 
 import gg.jte.TemplateOutput;
 import gg.jte.models.runtime.JteModel;
+import java.io.InvalidObjectException;
+import java.io.ObjectInputStream;
+import java.io.Serial;
+import java.io.Serializable;
 import java.util.Map;
 import java.util.Objects;
-import java.util.function.Function;
 
 /**
  * Immutable, renderable Lucide icon. Fluent methods return new icons and preserve
  * the original icon's options. Obtain icons from {@link LucideIcons}.
+ * Java serialization requires serializable custom attribute values.
+ * If the icon name is unavailable when deserializing, the icon falls back to
+ * {@link LucideIcons#lucideCircleQuestionMark(IconOptions)} with the stored options.
  */
-public final class Icon implements JteModel {
-    private final Function<IconOptions, JteModel> renderer;
+public final class Icon implements JteModel, Serializable {
+    @Serial
+    private static final long serialVersionUID = 1L;
+
+    private final IconRenderer renderer;
     private final IconOptions options;
 
-    Icon(Function<IconOptions, JteModel> renderer, IconOptions options) {
+    Icon(IconRenderer renderer, IconOptions options) {
         this.renderer = Objects.requireNonNull(renderer, "renderer");
         this.options = Objects.requireNonNull(options, "options");
+    }
+
+    // Store the name as a string so a removed enum constant cannot abort the session read.
+    @Serial
+    private Object writeReplace() {
+        return new SerializedIcon(renderer.name(), options);
+    }
+
+    @Serial
+    private void readObject(ObjectInputStream input) throws InvalidObjectException {
+        throw new InvalidObjectException("Serialization proxy required");
+    }
+
+    private record SerializedIcon(String name, IconOptions options) implements Serializable {
+        @Serial
+        private static final long serialVersionUID = 1L;
+
+        @Serial
+        private Object readResolve() throws InvalidObjectException {
+            if (name == null || options == null) {
+                throw new InvalidObjectException("Missing icon name or options");
+            }
+            IconRenderer renderer;
+            try {
+                renderer = IconRenderer.valueOf(name);
+            } catch (IllegalArgumentException unknownName) {
+                renderer = IconRenderer.CIRCLE_QUESTION_MARK;
+            }
+            return new Icon(renderer, options);
+        }
     }
 
     /** Returns an icon with a positive width and height in pixels. */
@@ -81,7 +120,7 @@ public final class Icon implements JteModel {
 
     @Override
     public void render(TemplateOutput output) {
-        renderer.apply(options).render(output);
+        renderer.render(options).render(output);
     }
 
     @Override
