@@ -47,9 +47,6 @@ public final class Icon implements JteModel, Serializable {
 
     private record SerializedIcon(String name, IconOptions options) implements Serializable {
         @Serial
-        private static final long serialVersionUID = 1L;
-
-        @Serial
         private Object readResolve() throws InvalidObjectException {
             if (name == null || options == null) {
                 throw new InvalidObjectException("Missing icon name or options");

@@ -1,6 +1,5 @@
 package io.github.sgruendel.lucide.jte;
 
-import java.io.Serial;
 import java.io.Serializable;
 import java.math.BigDecimal;
 import java.util.Collections;
@@ -24,9 +23,6 @@ import java.util.Objects;
  */
 public record IconOptions(String size, String fill, String color, String strokeWidth,
                           boolean nonScalingStroke, Map<String, ?> attrs) implements Serializable {
-    @Serial
-    private static final long serialVersionUID = 1L;
-
     /** Default Lucide options: 24 pixels, no fill, currentColor, stroke width 2. */
     public static final IconOptions DEFAULT = new IconOptions("24", "none", "currentColor", "2", false, Map.of());
 
