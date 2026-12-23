@@ -4,6 +4,7 @@ import org.junit.jupiter.api.Test;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
 import java.io.IOException;
+import java.io.InvalidObjectException;
 import java.io.NotSerializableException;
 import java.io.ObjectInputStream;
 import java.io.ObjectOutputStream;
@@ -30,32 +31,30 @@ class IconSerializationTest {
     }
 
     @Test
+    void everyFactoryRestoresTheSameIcon() throws Exception {
+        var options = IconOptions.DEFAULT.size(16).cssClass("small");
+        for (var method : LucideIcon.class.getDeclaredMethods()) {
+            var factory = LucideIcons.class.getDeclaredMethod(method.getName(), IconOptions.class);
+            var icon = (Icon) factory.invoke(null, options);
+            assertEquals(icon.render(), ((Icon) roundTrip(icon)).render(), method.getName());
+        }
+    }
+
+    @Test
     void missingIconFallsBackWithoutLosingTheFlashMessageOrOptions() throws Exception {
         record FlashMessage(String text, Icon icon) implements Serializable {}
 
         var options = IconOptions.DEFAULT.size("1em").color("blue").cssClass("notice")
                 .attr("aria-label", "Information").attr("data-count", 3);
         var message = new FlashMessage("Changes saved", lucideInfo(options));
-        var bytes = new ByteArrayOutputStream();
-        // Simulate a session written by a version that had a different icon name.
-        try (var output = new ObjectOutputStream(bytes) {
-            {
-                enableReplaceObject(true);
-            }
+        var restored = (FlashMessage) roundTripWithFactoryName(message, "lucideRemovedIcon");
+        assertEquals(message.text(), restored.text());
+        assertEquals(lucideCircleQuestionMark(options).render(), restored.icon().render());
+    }
 
-            @Override
-            protected Object replaceObject(Object value) {
-                return "INFO".equals(value) ? "REMOVED_ICON" : value;
-            }
-        }) {
-            output.writeObject(message);
-        }
-
-        try (var input = new ObjectInputStream(new ByteArrayInputStream(bytes.toByteArray()))) {
-            var restored = (FlashMessage) input.readObject();
-            assertEquals(message.text(), restored.text());
-            assertEquals(lucideCircleQuestionMark(options).render(), restored.icon().render());
-        }
+    @Test
+    void missingNameIsInvalidInsteadOfFallingBack() {
+        assertThrows(InvalidObjectException.class, () -> roundTripWithFactoryName(lucideInfo(), null));
     }
 
     @Test
@@ -71,6 +70,26 @@ class IconSerializationTest {
         var options = IconOptions.DEFAULT.attr("data-value", new Object());
         assertThrows(NotSerializableException.class, () -> serialize(options));
         assertThrows(NotSerializableException.class, () -> serialize(lucideInfo(options)));
+    }
+
+    private static Object roundTripWithFactoryName(Object value, String name) throws Exception {
+        var bytes = new ByteArrayOutputStream();
+        try (var output = new ObjectOutputStream(bytes) {
+            {
+                enableReplaceObject(true);
+            }
+
+            @Override
+            protected Object replaceObject(Object value) {
+                return "lucideInfo".equals(value) ? name : value;
+            }
+        }) {
+            output.writeObject(value);
+        }
+
+        try (var input = new ObjectInputStream(new ByteArrayInputStream(bytes.toByteArray()))) {
+            return input.readObject();
+        }
     }
 
     private static Object roundTrip(Object value) throws IOException, ClassNotFoundException {

@@ -3,7 +3,7 @@
 [![Maven Central][maven-badge]][maven-central]
 [![Build status][build-badge]][build-status]
 [![Java 17+][java-badge]](#dependency)
-[![Lucide 1.93.0][lucide-badge]](https://lucide.dev/)
+[![Lucide 1.96.0][lucide-badge]](https://lucide.dev/)
 [![License: MIT][license-badge]](LICENSE)
 
 [maven-badge]: https://img.shields.io/maven-central/v/io.github.sgruendel/lucide-jte.svg
@@ -11,14 +11,14 @@
 [build-badge]: https://github.com/sgruendel/lucide-jte/actions/workflows/verify.yaml/badge.svg?branch=main
 [build-status]: https://github.com/sgruendel/lucide-jte/actions/workflows/verify.yaml
 [java-badge]: https://img.shields.io/badge/Java-17%2B-blue.svg
-[lucide-badge]: https://img.shields.io/badge/Lucide-1.93.0-f56565.svg
+[lucide-badge]: https://img.shields.io/badge/Lucide-1.96.0-f56565.svg
 [license-badge]: https://img.shields.io/badge/License-MIT-green.svg
 
 Type-safe [Lucide](https://lucide.dev/) icon components for
 [Java Template Engine (JTE)](https://jte.gg/). A regular Java library with no
 Spring or Basecoat dependency.
 
-Requires Java 17 or newer. Built with JTE 3.2.5 and Lucide 1.93.0.
+Requires Java 17 or newer. Built with JTE 3.2.5 and Lucide 1.96.0.
 
 ## Dependency
 
@@ -28,7 +28,7 @@ Available on [Maven Central][maven-central]. Add the dependency to your project:
 <dependency>
     <groupId>io.github.sgruendel</groupId>
     <artifactId>lucide-jte</artifactId>
-    <version>1.93.0</version>
+    <version>1.96.0</version>
 </dependency>
 ```
 
@@ -40,7 +40,7 @@ repositories {
 }
 
 dependencies {
-    implementation("io.github.sgruendel:lucide-jte:1.93.0")
+    implementation("io.github.sgruendel:lucide-jte:1.96.0")
 }
 ```
 
@@ -185,9 +185,20 @@ session-backed model such as a flash message. Every non-null custom attribute
 value must also be serializable. Otherwise, `ObjectOutputStream.writeObject`
 throws `NotSerializableException` and the write fails.
 
-An icon is stored by name along with its options. If a library upgrade renames
-or removes the icon, deserialization falls back to `lucideCircleQuestionMark()`
-with the original styling and attributes. The rest of the flash message stays intact.
+An icon stores its factory method name and options. Deserialization looks up
+the factory by reflection. If a library upgrade renames or removes the factory,
+the icon falls back to `lucideCircleQuestionMark()` with the original styling
+and attributes. The rest of the flash message stays intact. If an existing
+factory cannot be accessed or invoked, deserialization fails with
+`InvalidObjectException` and preserves the cause.
+
+### GraalVM Native Image
+
+The JAR includes reachability metadata for the icon factories, serialized
+icons and options, and the binary JTE templates. It covers string and boxed
+primitive attribute values. Register your application's session models and
+any additional custom attribute types for serialization in your native image.
+Java serialization in native images requires GraalVM for JDK 25 or newer.
 
 ## Accessibility
 
@@ -216,7 +227,7 @@ in the browser. Utility classes such as `size-4` require your application's CSS.
 
 ## Icon versions
 
-Version 1.93.0 provides 2,198 canonical icons from Lucide 1.93.0. The release script
+Version 1.96.0 provides 2,212 canonical icons from Lucide 1.96.0. The release script
 uses the same version for the library and the Lucide package, installing Lucide
 and regenerating the icon set when its version changes.
 Browse the [Lucide icon catalog](https://lucide.dev/icons/)

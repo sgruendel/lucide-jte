@@ -53,9 +53,7 @@ test("generation removes stale icons, updates notices, and check mode detects dr
         const helpers = fs.readFileSync(path.join(root, facade), "utf8");
         assert.match(helpers, /public static Icon lucideCheck\(\)/);
         assert.match(helpers, /public static Icon lucideCheck\(IconOptions options\)/);
-        assert.match(helpers, /new Icon\(IconRenderer.CHECK, options\)/);
-        const renderer = fs.readFileSync(path.join(root, "src/main/java/io/github/sgruendel/lucide/jte/IconRenderer.java"), "utf8");
-        assert.match(renderer, /case CHECK -> INSTANCE\.lucideCheck\(options\)/);
+        assert.match(helpers, /new Icon\("lucideCheck", INSTANCE::lucideCheck, options\)/);
         assert.doesNotMatch(helpers, /public static Icon check\(/);
         // The Lucide version only lives in the properties file, so upgrades don't touch unchanged icons.
         assert.doesNotMatch(helpers, /9\.9\.9/);

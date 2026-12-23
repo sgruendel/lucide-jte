@@ -1,0 +1,24 @@
+{
+  "reflection": [
+    { "type": "io.github.sgruendel.lucide.jte.LucideIcons", "allDeclaredMethods": true },
+    { "type": "io.github.sgruendel.lucide.jte.Icon", "serializable": true },
+    { "type": "io.github.sgruendel.lucide.jte.Icon$SerializedIcon", "serializable": true },
+    { "type": "io.github.sgruendel.lucide.jte.IconOptions", "serializable": true },
+    { "type": "java.util.Collections$UnmodifiableMap", "serializable": true },
+    { "type": "java.util.HashMap", "serializable": true },
+    { "type": "java.util.LinkedHashMap", "serializable": true },
+    { "type": "java.lang.String", "serializable": true },
+    { "type": "java.lang.Boolean", "serializable": true },
+    { "type": "java.lang.Character", "serializable": true },
+    { "type": "java.lang.Number", "serializable": true },
+    { "type": "java.lang.Byte", "serializable": true },
+    { "type": "java.lang.Short", "serializable": true },
+    { "type": "java.lang.Integer", "serializable": true },
+    { "type": "java.lang.Long", "serializable": true },
+    { "type": "java.lang.Float", "serializable": true },
+    { "type": "java.lang.Double", "serializable": true }
+  ],
+  "resources": [
+    { "glob": "io/github/sgruendel/lucide/jte/Jtelucide*Generated.bin" }
+  ]
+}

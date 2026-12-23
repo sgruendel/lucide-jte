@@ -18,6 +18,7 @@ class ConsumerTest {
         assertTrue(location.getPath().endsWith(".jar"), "Test must use the packaged library");
         try (var jar = new JarFile(Path.of(location.toURI()).toFile())) {
             assertNotNull(jar.getEntry("io/github/sgruendel/lucide/jte/JtelucideCheckGenerated.bin"));
+            assertNotNull(jar.getEntry("META-INF/native-image/io.github.sgruendel/lucide-jte/reachability-metadata.json"));
             assertNotNull(jar.getEntry("META-INF/LICENSE"));
             assertNotNull(jar.getEntry("META-INF/THIRD-PARTY-LICENSES/LUCIDE.txt"));
             assertFalse(jar.stream().anyMatch(entry -> entry.getName().endsWith(".jte")));

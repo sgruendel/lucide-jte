@@ -40,13 +40,11 @@ public record IconOptions(String size, String fill, String color, String strokeW
         }
         Objects.requireNonNull(fill, "fill");
         Objects.requireNonNull(color, "color");
-        if (attrs == null) {
-            attrs = Map.of();
-        } else {
-            var copy = new LinkedHashMap<String, Object>();
+        var copy = new LinkedHashMap<String, Object>();
+        if (attrs != null) {
             attrs.forEach((key, value) -> copy.put(Objects.requireNonNull(key, "attribute name"), value));
-            attrs = Collections.unmodifiableMap(copy);
         }
+        attrs = Collections.unmodifiableMap(copy);
     }
 
     /** Creates options with a positive size and a nonnegative stroke width. */
